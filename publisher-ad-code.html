@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Generate and manage Zongo advertising code for your approved websites and ad placements."
+    >
+
+    <meta
+        name="theme-color"
+        content="#f59e0b"
+    >
+
+    <title>Ad Code | Zongo Publisher</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-ad-code.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================================
+     DASHBOARD APP
+========================================================== -->
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+
+    <!-- ======================================================
+         SIDEBAR OVERLAY
+    ======================================================= -->
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- ======================================================
+         SIDEBAR
+    ======================================================= -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+        <div class="sidebar-header">
+
+            <div class="brand">
+                <span class="brand-mark">A</span>
+
+                <div class="brand-text">
+                    <strong>Zongo</strong>
+                    <span>Publisher</span>
+                </div>
+            </div>
+
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- PROFILE -->
+
+        <div class="sidebar-profile">
+
+            <div
+                id="sidebarProfileAvatar"
+                class="profile-avatar"
+            >
+                P
+            </div>
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-navigation">
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">▣</span>
+                <span>My Websites</span>
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">＋</span>
+                <span>Add Website</span>
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">▤</span>
+                <span>Ad Placements</span>
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-link active"
+            >
+                <span class="navigation-icon">&lt;/&gt;</span>
+                <span>Ad Code</span>
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">₦</span>
+                <span>Earnings</span>
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">⇧</span>
+                <span>Withdrawals</span>
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">↔</span>
+                <span>Transactions</span>
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">◉</span>
+                <span>Profile</span>
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-link"
+            >
+                <span class="navigation-icon">?</span>
+                <span>Support</span>
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR FOOTER -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+                <span>⇥</span>
+                <span>Logout</span>
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ======================================================
+         MAIN WRAPPER
+    ======================================================= -->
+
+    <div class="dashboard-main-wrapper">
+
+
+        <!-- ==================================================
+             HEADER
+        =================================================== -->
+
+        <header class="dashboard-header">
+
+            <button
+                id="mobileMenuButton"
+                class="mobile-menu-button"
+                type="button"
+                aria-label="Open menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <div class="header-page-title">
+
+                <span>Publisher</span>
+
+                <h1>
+                    Ad Code
+                </h1>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ==================================================
+             MAIN CONTENT
+        =================================================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- PAGE INTRO -->
+
+            <section class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        MONETIZATION
+                    </span>
+
+                    <h2>
+                        Generate Ad Code
+                    </h2>
+
+                    <p>
+                        Select an approved website and active
+                        placement to generate the code you need
+                        to display Zongo advertisements.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 FORM GRID
+            ================================================== -->
+
+            <section class="ad-code-layout">
+
+
+                <!-- =================================================
+                     GENERATOR CARD
+                ================================================== -->
+
+                <div class="ad-code-card generator-card">
+
+                    <div class="card-heading">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                AD CODE GENERATOR
+                            </span>
+
+                            <h3>
+                                Create your ad code
+                            </h3>
+
+                            <p>
+                                Only approved websites and active
+                                placements can generate ad code.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-message hidden" id="formMessage">
+                    </div>
+
+
+                    <form
+                        id="adCodeForm"
+                        novalidate
+                    >
+
+
+                        <!-- WEBSITE -->
+
+                        <div class="form-group">
+
+                            <label for="websiteSelect">
+                                Website
+                            </label>
+
+                            <select
+                                id="websiteSelect"
+                                name="website"
+                                required
+                            >
+
+                                <option value="">
+                                    Select an approved website
+                                </option>
+
+                            </select>
+
+                            <small
+                                id="websiteHelp"
+                                class="field-help"
+                            >
+                                Choose one of your approved websites.
+                            </small>
+
+                            <div
+                                id="websiteError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+
+                        <!-- PLACEMENT -->
+
+                        <div class="form-group">
+
+                            <label for="placementSelect">
+                                Ad Placement
+                            </label>
+
+                            <select
+                                id="placementSelect"
+                                name="placement"
+                                required
+                                disabled
+                            >
+
+                                <option value="">
+                                    Select a website first
+                                </option>
+
+                            </select>
+
+                            <small
+                                id="placementHelp"
+                                class="field-help"
+                            >
+                                Only active placements are available.
+                            </small>
+
+                            <div
+                                id="placementError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+
+                        <!-- AD FORMAT -->
+
+                        <div class="form-group">
+
+                            <label for="adFormat">
+                                Ad Format
+                            </label>
+
+                            <select
+                                id="adFormat"
+                                name="adFormat"
+                                required
+                            >
+
+                                <option value="">
+                                    Select ad format
+                                </option>
+
+                                <option value="display">
+                                    Display Banner
+                                </option>
+
+                                <option value="responsive">
+                                    Responsive Display
+                                </option>
+
+                                <option value="native">
+                                    Native Advertisement
+                                </option>
+
+                                <option value="text">
+                                    Text Advertisement
+                                </option>
+
+                            </select>
+
+                            <div
+                                id="adFormatError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+
+                        <!-- AD SIZE -->
+
+                        <div class="form-group">
+
+                            <label for="adSize">
+                                Ad Size
+                            </label>
+
+                            <select
+                                id="adSize"
+                                name="adSize"
+                            >
+
+                                <option value="responsive">
+                                    Responsive
+                                </option>
+
+                                <option value="728x90">
+                                    728 × 90
+                                </option>
+
+                                <option value="300x250">
+                                    300 × 250
+                                </option>
+
+                                <option value="336x280">
+                                    336 × 280
+                                </option>
+
+                                <option value="300x600">
+                                    300 × 600
+                                </option>
+
+                                <option value="320x50">
+                                    320 × 50
+                                </option>
+
+                                <option value="320x100">
+                                    320 × 100
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- GENERATE -->
+
+                        <button
+                            id="generateCodeButton"
+                            class="primary-button"
+                            type="submit"
+                        >
+
+                            <span id="generateButtonText">
+                                Generate Ad Code
+                            </span>
+
+                            <span
+                                id="generateButtonLoader"
+                                class="button-loader hidden"
+                            ></span>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     INFORMATION CARD
+                ================================================== -->
+
+                <aside class="ad-code-info-card">
+
+                    <div class="info-icon">
+                        &lt;/&gt;
+                    </div>
+
+                    <h3>
+                        How it works
+                    </h3>
+
+                    <ol>
+
+                        <li>
+                            <span>1</span>
+                            Select your approved website.
+                        </li>
+
+                        <li>
+                            <span>2</span>
+                            Select an active ad placement.
+                        </li>
+
+                        <li>
+                            <span>3</span>
+                            Choose your preferred ad format.
+                        </li>
+
+                        <li>
+                            <span>4</span>
+                            Generate and copy the code.
+                        </li>
+
+                        <li>
+                            <span>5</span>
+                            Paste it into your website.
+                        </li>
+
+                    </ol>
+
+                    <div class="info-warning">
+
+                        <strong>
+                            Important
+                        </strong>
+
+                        <p>
+                            Do not modify the generated publisher
+                            identifiers. Changing them may prevent
+                            Zongo from correctly recording
+                            impressions and clicks.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 GENERATED CODE
+            ================================================== -->
+
+            <section
+                id="generatedCodeSection"
+                class="generated-code-section hidden"
+            >
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="card-eyebrow">
+                            GENERATED CODE
+                        </span>
+
+                        <h2>
+                            Your Zongo Code
+                        </h2>
+
+                        <p>
+                            Copy this code and place it where you
+                            want the advertisement to appear.
+                        </p>
+
+                    </div>
+
+                    <button
+                        id="copyCodeButton"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        <span id="copyCodeButtonText">
+                            Copy Code
+                        </span>
+                    </button>
+
+                </div>
+
+
+                <div class="code-container">
+
+                    <pre><code id="generatedAdCode"></code></pre>
+
+                </div>
+
+
+                <div
+                    id="copyMessage"
+                    class="copy-message hidden"
+                >
+                    Ad code copied successfully.
+                </div>
+
+
+                <!-- CODE DETAILS -->
+
+                <div class="code-details">
+
+                    <div class="code-detail">
+
+                        <span>
+                            Website
+                        </span>
+
+                        <strong id="generatedWebsiteName">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="code-detail">
+
+                        <span>
+                            Placement
+                        </span>
+
+                        <strong id="generatedPlacementName">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="code-detail">
+
+                        <span>
+                            Format
+                        </span>
+
+                        <strong id="generatedAdFormat">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="code-detail">
+
+                        <span>
+                            Size
+                        </span>
+
+                        <strong id="generatedAdSize">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 INSTALLATION GUIDE
+            ================================================== -->
+
+            <section class="installation-card">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="card-eyebrow">
+                            INSTALLATION
+                        </span>
+
+                        <h2>
+                            Where should I place the code?
+                        </h2>
+
+                        <p>
+                            Place the generated code inside the
+                            HTML of the page where you want the
+                            advertisement to appear.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="installation-grid">
+
+
+                    <div class="installation-step">
+
+                        <div class="step-number">
+                            01
+                        </div>
+
+                        <h3>
+                            Choose a location
+                        </h3>
+
+                        <p>
+                            Pick the location on your website
+                            where the advertisement should appear.
+                        </p>
+
+                    </div>
+
+
+                    <div class="installation-step">
+
+                        <div class="step-number">
+                            02
+                        </div>
+
+                        <h3>
+                            Copy your code
+                        </h3>
+
+                        <p>
+                            Use the Copy Code button to copy the
+                            complete Zongo advertisement code.
+                        </p>
+
+                    </div>
+
+
+                    <div class="installation-step">
+
+                        <div class="step-number">
+                            03
+                        </div>
+
+                        <h3>
+                            Paste into your website
+                        </h3>
+
+                        <p>
+                            Paste the code into your website's
+                            HTML where the ad should appear.
+                        </p>
+
+                    </div>
+
+
+                    <div class="installation-step">
+
+                        <div class="step-number">
+                            04
+                        </div>
+
+                        <h3>
+                            Start earning
+                        </h3>
+
+                        <p>
+                            Once the ad starts receiving traffic,
+                            eligible impressions and clicks can
+                            generate publisher earnings.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================================
+     JAVASCRIPT
+========================================================== -->
+
+<script type="module">
+
+    import {
+        initializePublisherAdCode
+    } from "./publisher-ad-code.js";
+
+
+    initializePublisherAdCode();
+
+</script>
+
+
+</body>
+
+</html>
+

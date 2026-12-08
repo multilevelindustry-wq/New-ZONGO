@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <title>Add Website | Zongo Publisher</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-add-website.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ==========================================================
+         DASHBOARD APP
+    =========================================================== -->
+
+    <div id="dashboardApp">
+
+
+        <!-- ======================================================
+             SIDEBAR OVERLAY
+        ======================================================= -->
+
+        <div
+            id="sidebarOverlay"
+            class="sidebar-overlay"
+        ></div>
+
+
+        <!-- ======================================================
+             SIDEBAR
+        ======================================================= -->
+
+        <aside
+            id="dashboardSidebar"
+            class="dashboard-sidebar"
+        >
+
+            <div class="sidebar-header">
+
+                <a
+                    href="publisher-dashboard.html"
+                    class="sidebar-logo"
+                >
+                    <span class="logo-mark">A</span>
+                    <span>Zongo</span>
+                </a>
+
+                <button
+                    type="button"
+                    id="sidebarCloseButton"
+                    class="sidebar-close-button"
+                    aria-label="Close menu"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- Publisher Profile -->
+
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar-wrapper">
+
+                    <img
+                        id="sidebarProfileAvatar"
+                        class="profile-avatar"
+                        src="https://via.placeholder.com/80"
+                        alt="Publisher profile"
+                    >
+
+                </div>
+
+                <div class="sidebar-profile-details">
+
+                    <strong id="sidebarProfileName">
+                        Publisher
+                    </strong>
+
+                    <span>
+                        Publisher Account
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <nav class="sidebar-navigation">
+
+                <a
+                    href="publisher-dashboard.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>⌂</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a
+                    href="publisher-websites.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>▣</span>
+                    <span>My Websites</span>
+                </a>
+
+                <a
+                    href="publisher-add-website.html"
+                    class="sidebar-nav-link active"
+                >
+                    <span>＋</span>
+                    <span>Add Website</span>
+                </a>
+
+                <a
+                    href="publisher-placements.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>◫</span>
+                    <span>Ad Placements</span>
+                </a>
+
+                <a
+                    href="publisher-ad-code.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>&lt;/&gt;</span>
+                    <span>Ad Code</span>
+                </a>
+
+                <a
+                    href="publisher-earnings.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>◈</span>
+                    <span>Earnings</span>
+                </a>
+
+                <a
+                    href="publisher-withdrawals.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>⇩</span>
+                    <span>Withdrawals</span>
+                </a>
+
+                <a
+                    href="publisher-transactions.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>↔</span>
+                    <span>Transactions</span>
+                </a>
+
+                <a
+                    href="publisher-profile.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>◯</span>
+                    <span>Profile</span>
+                </a>
+
+                <a
+                    href="publisher-settings.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>⚙</span>
+                    <span>Settings</span>
+                </a>
+
+                <a
+                    href="publisher-support.html"
+                    class="sidebar-nav-link"
+                >
+                    <span>?</span>
+                    <span>Support</span>
+                </a>
+
+            </nav>
+
+
+            <!-- Sidebar Footer -->
+
+            <div class="sidebar-footer">
+
+                <button
+                    type="button"
+                    id="logoutButton"
+                    class="logout-button"
+                >
+                    <span>↪</span>
+                    <span>Logout</span>
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ======================================================
+             MAIN WRAPPER
+        ======================================================= -->
+
+        <main class="dashboard-main-wrapper">
+
+
+            <!-- ==================================================
+                 HEADER
+            =================================================== -->
+
+            <header class="dashboard-header">
+
+                <div class="header-left">
+
+                    <button
+                        type="button"
+                        id="mobileMenuButton"
+                        class="mobile-menu-button"
+                        aria-label="Open menu"
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                    <div>
+
+                        <p class="header-label">
+                            Publisher
+                        </p>
+
+                        <h1>
+                            Add Website
+                        </h1>
+
+                    </div>
+
+                </div>
+
+
+                <div class="header-right">
+
+                    <button
+                        type="button"
+                        id="notificationButton"
+                        class="notification-button"
+                        aria-label="Notifications"
+                    >
+                        <span>🔔</span>
+
+                        <span
+                            id="notificationCount"
+                            class="notification-count"
+                            hidden
+                        >
+                            0
+                        </span>
+
+                    </button>
+
+
+                    <div class="header-profile">
+
+                        <img
+                            id="headerProfileAvatar"
+                            src="https://via.placeholder.com/80"
+                            alt="Publisher profile"
+                        >
+
+                        <span id="headerProfileName">
+                            Publisher
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ==================================================
+                 PAGE CONTENT
+            =================================================== -->
+
+            <section class="page-content">
+
+
+                <!-- Page Intro -->
+
+                <div class="page-intro">
+
+                    <div>
+
+                        <p class="page-eyebrow">
+                            WEBSITE MANAGEMENT
+                        </p>
+
+                        <h2>
+                            Add a new website
+                        </h2>
+
+                        <p>
+                            Submit your website to Zongo and start
+                            monetizing your traffic with advertising
+                            placements.
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="publisher-websites.html"
+                        class="back-button"
+                    >
+                        ← My Websites
+                    </a>
+
+                </div>
+
+
+                <!-- ==================================================
+                     FORM AREA
+                =================================================== -->
+
+                <div class="content-grid">
+
+
+                    <!-- Main Form -->
+
+                    <section class="form-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>
+                                    Website Information
+                                </h3>
+
+                                <p>
+                                    Enter accurate information about
+                                    your website.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <form
+                            id="addWebsiteForm"
+                            novalidate
+                        >
+
+
+                            <!-- Website Name -->
+
+                            <div class="form-group">
+
+                                <label for="websiteName">
+                                    Website Name
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="websiteName"
+                                    name="websiteName"
+                                    placeholder="e.g. My Technology Blog"
+                                    maxlength="100"
+                                    autocomplete="organization"
+                                    required
+                                >
+
+                                <small>
+                                    Use the name visitors know your
+                                    website by.
+                                </small>
+
+                                <p
+                                    id="websiteNameError"
+                                    class="field-error"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+
+                            <!-- Website Domain -->
+
+                            <div class="form-group">
+
+                                <label for="websiteDomain">
+                                    Website URL
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="url"
+                                    id="websiteDomain"
+                                    name="websiteDomain"
+                                    placeholder="https://example.com"
+                                    maxlength="300"
+                                    inputmode="url"
+                                    autocomplete="url"
+                                    required
+                                >
+
+                                <small>
+                                    Enter the complete URL of your
+                                    website, including https://
+                                </small>
+
+                                <p
+                                    id="websiteDomainError"
+                                    class="field-error"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+
+                            <!-- Category -->
+
+                            <div class="form-group">
+
+                                <label for="websiteCategory">
+                                    Website Category
+                                    <span>*</span>
+                                </label>
+
+                                <select
+                                    id="websiteCategory"
+                                    name="websiteCategory"
+                                    required
+                                >
+
+                                    <option
+                                        value=""
+                                        selected
+                                        disabled
+                                    >
+                                        Select a category
+                                    </option>
+
+                                    <option value="technology">
+                                        Technology
+                                    </option>
+
+                                    <option value="news">
+                                        News & Media
+                                    </option>
+
+                                    <option value="entertainment">
+                                        Entertainment
+                                    </option>
+
+                                    <option value="education">
+                                        Education
+                                    </option>
+
+                                    <option value="business">
+                                        Business
+                                    </option>
+
+                                    <option value="finance">
+                                        Finance
+                                    </option>
+
+                                    <option value="health">
+                                        Health & Wellness
+                                    </option>
+
+                                    <option value="lifestyle">
+                                        Lifestyle
+                                    </option>
+
+                                    <option value="sports">
+                                        Sports
+                                    </option>
+
+                                    <option value="gaming">
+                                        Gaming
+                                    </option>
+
+                                    <option value="shopping">
+                                        Shopping
+                                    </option>
+
+                                    <option value="travel">
+                                        Travel
+                                    </option>
+
+                                    <option value="food">
+                                        Food
+                                    </option>
+
+                                    <option value="blog">
+                                        Blog / Personal
+                                    </option>
+
+                                    <option value="other">
+                                        Other
+                                    </option>
+
+                                </select>
+
+                                <small>
+                                    Choose the category that best
+                                    describes your website.
+                                </small>
+
+                                <p
+                                    id="websiteCategoryError"
+                                    class="field-error"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+
+                            <!-- Description -->
+
+                            <div class="form-group">
+
+                                <label for="websiteDescription">
+                                    Website Description
+                                    <span>*</span>
+                                </label>
+
+                                <textarea
+                                    id="websiteDescription"
+                                    name="websiteDescription"
+                                    rows="5"
+                                    maxlength="500"
+                                    placeholder="Briefly describe what your website is about..."
+                                    required
+                                ></textarea>
+
+                                <div class="textarea-footer">
+
+                                    <small>
+                                        Give advertisers a clear
+                                        understanding of your audience
+                                        and content.
+                                    </small>
+
+                                    <span id="descriptionCounter">
+                                        0 / 500
+                                    </span>
+
+                                </div>
+
+                                <p
+                                    id="websiteDescriptionError"
+                                    class="field-error"
+                                    hidden
+                                ></p>
+
+                            </div>
+
+
+                            <!-- Monthly Traffic -->
+
+                            <div class="form-group">
+
+                                <label for="monthlyTraffic">
+                                    Estimated Monthly Visitors
+                                </label>
+
+                                <select
+                                    id="monthlyTraffic"
+                                    name="monthlyTraffic"
+                                >
+
+                                    <option value="">
+                                        Select an estimate
+                                    </option>
+
+                                    <option value="under-1000">
+                                        Under 1,000
+                                    </option>
+
+                                    <option value="1000-5000">
+                                        1,000 – 5,000
+                                    </option>
+
+                                    <option value="5000-10000">
+                                        5,000 – 10,000
+                                    </option>
+
+                                    <option value="10000-50000">
+                                        10,000 – 50,000
+                                    </option>
+
+                                    <option value="50000-100000">
+                                        50,000 – 100,000
+                                    </option>
+
+                                    <option value="100000-500000">
+                                        100,000 – 500,000
+                                    </option>
+
+                                    <option value="500000-plus">
+                                        500,000+
+                                    </option>
+
+                                </select>
+
+                                <small>
+                                    This helps advertisers understand
+                                    the potential reach of your website.
+                                </small>
+
+                            </div>
+
+
+                                                       <!-- Country -->
+
+                            <div class="form-group">
+
+                                <label for="websiteCountry">
+                                    Primary Audience Country
+                                </label>
+
+                                <select
+                                    id="websiteCountry"
+                                    name="websiteCountry"
+                                >
+
+                                    <option value="">
+                                        Select a country
+                                    </option>
+
+                                    <option value="NG">
+                                        Nigeria
+                                    </option>
+
+                                    <option value="US">
+                                        United States
+                                    </option>
+
+                                    <option value="GB">
+                                        United Kingdom
+                                    </option>
+
+                                    <option value="CA">
+                                        Canada
+                                    </option>
+
+                                    <option value="GH">
+                                        Ghana
+                                    </option>
+
+                                    <option value="KE">
+                                        Kenya
+                                    </option>
+
+                                    <option value="ZA">
+                                        South Africa
+                                    </option>
+
+                                    <option value="IN">
+                                        India
+                                    </option>
+
+                                    <option value="AU">
+                                        Australia
+                                    </option>
+
+                                    <option value="DE">
+                                        Germany
+                                    </option>
+
+                                    <option value="FR">
+                                        France
+                                    </option>
+
+                                    <option value="OTHER">
+                                        Other
+                                    </option>
+
+                                </select>
+
+                                <small>
+                                    Select the country where most of
+                                    your visitors are located.
+                                </small>
+
+                            </div>
+
+
+                            <!-- Consent -->
+
+                            <div class="submission-notice">
+
+                                <div class="notice-icon">
+                                    ✓
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Website review
+                                    </strong>
+
+                                    <p>
+                                        New websites are submitted for
+                                        review. Your website will remain
+                                        <strong>Pending</strong> until
+                                        approved by Zongo.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Form Message -->
+
+                            <div
+                                id="formMessage"
+                                class="form-message"
+                                hidden
+                            ></div>
+
+
+                            <!-- Submit -->
+
+                            <div class="form-actions">
+
+                                <a
+                                    href="publisher-websites.html"
+                                    class="cancel-button"
+                                >
+                                    Cancel
+                                </a>
+
+                                <button
+                                    type="submit"
+                                    id="submitWebsiteButton"
+                                    class="submit-button"
+                                >
+
+                                    <span
+                                        id="submitButtonText"
+                                    >
+                                        Submit Website
+                                    </span>
+
+                                    <span
+                                        id="submitButtonLoader"
+                                        class="button-loader"
+                                        hidden
+                                    ></span>
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </section>
+
+
+                    <!-- ==================================================
+                         SIDE INFORMATION
+                    =================================================== -->
+
+                    <aside class="information-column">
+
+
+                        <!-- Approval Card -->
+
+                        <div class="info-card">
+
+                            <div class="info-card-icon">
+                                ✓
+                            </div>
+
+                            <h3>
+                                What happens next?
+                            </h3>
+
+                            <div class="steps">
+
+                                <div class="step">
+
+                                    <span>
+                                        1
+                                    </span>
+
+                                    <div>
+
+                                        <strong>
+                                            Submit your website
+                                        </strong>
+
+                                        <p>
+                                            Provide accurate website
+                                            information.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="step">
+
+                                    <span>
+                                        2
+                                    </span>
+
+                                    <div>
+
+                                        <strong>
+                                            Zongo reviews it
+                                        </strong>
+
+                                        <p>
+                                            Your website is checked before
+                                            approval.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="step">
+
+                                    <span>
+                                        3
+                                    </span>
+
+                                    <div>
+
+                                        <strong>
+                                            Create ad placements
+                                        </strong>
+
+                                        <p>
+                                            Approved websites can create
+                                            advertising spaces.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="step">
+
+                                    <span>
+                                        4
+                                    </span>
+
+                                    <div>
+
+                                        <strong>
+                                            Start earning
+                                        </strong>
+
+                                        <p>
+                                            Earn from ads displayed on
+                                            your approved website.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Guidelines -->
+
+                        <div class="guidelines-card">
+
+                            <h3>
+                                Website guidelines
+                            </h3>
+
+                            <ul>
+
+                                <li>
+                                    <span>✓</span>
+                                    Use a real website that you own or
+                                    manage.
+                                </li>
+
+                                <li>
+                                    <span>✓</span>
+                                    Make sure your website is accessible.
+                                </li>
+
+                                <li>
+                                    <span>✓</span>
+                                    Provide accurate website information.
+                                </li>
+
+                                <li>
+                                    <span>✓</span>
+                                    Avoid misleading or fraudulent
+                                    information.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ==========================================================
+         JAVASCRIPT
+    =========================================================== -->
+
+    <script type="module">
+
+        import {
+            initializePublisherAddWebsite
+        } from "./publisher-add-website.js";
+
+        initializePublisherAddWebsite();
+
+    </script>
+
+</body>
+
+</html>

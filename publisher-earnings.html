@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="View your Zongo publisher earnings, available balance, pending earnings and earnings history."
+    >
+
+    <title>Publisher Earnings | Zongo</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-earnings.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- ======================================================
+         SIDEBAR
+    ======================================================= -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+
+                <span class="logo-mark">
+                    A
+                </span>
+
+                <span class="logo-text">
+                    Zongo
+                </span>
+
+            </a>
+
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- ==================================================
+             SIDEBAR PROFILE
+        =================================================== -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             NAVIGATION
+        =================================================== -->
+
+        <nav class="sidebar-navigation">
+
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◫
+                </span>
+
+                <span>
+                    My Websites
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ＋
+                </span>
+
+                <span>
+                    Add Website
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Ad Placements
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Ad Code
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item active"
+            >
+
+                <span class="navigation-icon">
+                    ₦
+                </span>
+
+                <span>
+                    Earnings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⇩
+                </span>
+
+                <span>
+                    Withdrawals
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ↔
+                </span>
+
+                <span>
+                    Transactions
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◉
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ?
+                </span>
+
+                <span>
+                    Support
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- ==================================================
+             SIDEBAR FOOTER
+        =================================================== -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+
+                <span class="navigation-icon">
+                    ⇥
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================================
+         MAIN CONTENT
+    ======================================================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- ==================================================
+             HEADER
+        =================================================== -->
+
+        <header class="dashboard-header">
+
+
+            <div class="header-left">
+
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open menu"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>
+                        Publisher
+                    </span>
+
+                    <h1>
+                        Earnings
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================================
+             PAGE CONTENT
+        =================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- ==================================================
+                 PAGE INTRO
+            =================================================== -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        FINANCIAL OVERVIEW
+                    </span>
+
+                    <h2>
+                        Your Earnings
+                    </h2>
+
+                    <p>
+                        Track your advertising revenue, available
+                        balance, pending earnings and performance.
+                    </p>
+
+                </div>
+
+
+                <div class="page-intro-action">
+
+                    <a
+                        href="publisher-withdrawals.html"
+                        class="primary-action-button"
+                    >
+                        Withdraw Earnings
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 EARNINGS SUMMARY
+            =================================================== -->
+
+            <div class="earnings-summary-grid">
+
+
+                <!-- ==================================================
+                     TOTAL EARNINGS
+                =================================================== -->
+
+                <div class="earnings-card total-earnings-card">
+
+                    <div class="earnings-card-top">
+
+                        <div>
+
+                            <span class="earnings-card-label">
+                                Total Earnings
+                            </span>
+
+                            <strong
+                                id="totalEarnings"
+                                class="earnings-card-value"
+                            >
+                                ₦0.00
+                            </strong>
+
+                        </div>
+
+                        <div class="earnings-card-icon">
+                            ₦
+                        </div>
+
+                    </div>
+
+                    <span
+                        id="totalEarningsDescription"
+                        class="earnings-card-description"
+                    >
+                        All-time publisher earnings
+                    </span>
+
+                </div>
+
+
+                <!-- ==================================================
+                     AVAILABLE BALANCE
+                =================================================== -->
+
+                <div class="earnings-card available-balance-card">
+
+                    <div class="earnings-card-top">
+
+                        <div>
+
+                            <span class="earnings-card-label">
+                                Available Balance
+                            </span>
+
+                            <strong
+                                id="availableBalance"
+                                class="earnings-card-value"
+                            >
+                                ₦0.00
+                            </strong>
+
+                        </div>
+
+                        <div class="earnings-card-icon">
+                            ✓
+                        </div>
+
+                    </div>
+
+                    <span
+                        id="availableBalanceDescription"
+                        class="earnings-card-description"
+                    >
+                        Available for withdrawal
+                    </span>
+
+                </div>
+
+
+                <!-- ==================================================
+                     PENDING EARNINGS
+                =================================================== -->
+
+                <div class="earnings-card pending-earnings-card">
+
+                    <div class="earnings-card-top">
+
+                        <div>
+
+                            <span class="earnings-card-label">
+                                Pending Earnings
+                            </span>
+
+                            <strong
+                                id="pendingEarnings"
+                                class="earnings-card-value"
+                            >
+                                ₦0.00
+                            </strong>
+
+                        </div>
+
+                        <div class="earnings-card-icon">
+                            ◷
+                        </div>
+
+                    </div>
+
+                    <span
+                        id="pendingEarningsDescription"
+                        class="earnings-card-description"
+                    >
+                        Earnings awaiting confirmation
+                    </span>
+
+                </div>
+
+
+                <!-- ==================================================
+                     THIS MONTH
+                =================================================== -->
+
+                <div class="earnings-card monthly-earnings-card">
+
+                    <div class="earnings-card-top">
+
+                        <div>
+
+                            <span class="earnings-card-label">
+                                This Month
+                            </span>
+
+                            <strong
+                                id="monthlyEarnings"
+                                class="earnings-card-value"
+                            >
+                                ₦0.00
+                            </strong>
+
+                        </div>
+
+                        <div class="earnings-card-icon">
+                            ↑
+                        </div>
+
+                    </div>
+
+                    <span
+                        id="monthlyEarningsDescription"
+                        class="earnings-card-description"
+                    >
+                        Current month's earnings
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 PERFORMANCE OVERVIEW
+            =================================================== -->
+
+            <div class="earnings-main-grid">
+
+
+                <!-- ==================================================
+                     PERFORMANCE CARD
+                =================================================== -->
+
+                <div class="dashboard-card performance-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                PERFORMANCE
+                            </span>
+
+                            <h3>
+                                Earnings Performance
+                            </h3>
+
+                            <p>
+                                Overview of your advertising activity.
+                            </p>
+
+                        </div>
+
+
+                        <div class="period-selector-wrapper">
+
+                            <label
+                                for="earningsPeriod"
+                                class="sr-only"
+                            >
+                                Earnings period
+                            </label>
+
+                            <select
+                                id="earningsPeriod"
+                                class="period-selector"
+                            >
+
+                                <option value="7">
+                                    Last 7 days
+                                </option>
+
+                                <option
+                                    value="30"
+                                    selected
+                                >
+                                    Last 30 days
+                                </option>
+
+                                <option value="90">
+                                    Last 90 days
+                                </option>
+
+                                <option value="365">
+                                    Last 12 months
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         PERFORMANCE STATS
+                    =================================================== -->
+
+                    <div class="performance-stats">
+
+
+                        <div class="performance-stat">
+
+                            <span class="performance-stat-label">
+                                Impressions
+                            </span>
+
+                            <strong id="earningsImpressions">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="performance-stat">
+
+                            <span class="performance-stat-label">
+                                Clicks
+                            </span>
+
+                            <strong id="earningsClicks">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="performance-stat">
+
+                            <span class="performance-stat-label">
+                                CTR
+                            </span>
+
+                            <strong id="earningsCtr">
+                                0.00%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="performance-stat">
+
+                            <span class="performance-stat-label">
+                                eCPM
+                            </span>
+
+                            <strong id="earningsEcpm">
+                                ₦0.00
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         CHART
+                    =================================================== -->
+
+                    <div class="earnings-chart-container">
+
+                        <div class="chart-header">
+
+                            <span>
+                                Earnings Trend
+                            </span>
+
+                            <strong id="chartPeriodLabel">
+                                Last 30 days
+                            </strong>
+
+                        </div>
+
+
+                        <div
+    id="earningsChart"
+    class="earnings-chart"
+>
+
+    <div class="chart-empty-state">
+
+        <div class="chart-empty-icon">
+            ₦
+        </div>
+
+        <strong>
+            No earnings data yet
+        </strong>
+
+        <span>
+            Your earnings activity will appear
+            here once your ad placements start
+            generating revenue.
+        </span>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     EARNINGS BREAKDOWN
+=================================================== -->
+
+<div class="dashboard-card earnings-breakdown-card">
+
+
+    <div class="card-header">
+
+        <div>
+
+            <span class="card-eyebrow">
+                BREAKDOWN
+            </span>
+
+            <h3>
+                Earnings Sources
+            </h3>
+
+            <p>
+                Revenue generated across your
+                advertising activity.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="earnings-source-list">
+
+
+        <div class="earnings-source-item">
+
+            <div class="source-item-left">
+
+                <span class="source-icon">
+                    ◉
+                </span>
+
+                <div>
+
+                    <strong>
+                        Impressions
+                    </strong>
+
+                    <span>
+                        Display advertising revenue
+                    </span>
+
+                </div>
+
+            </div>
+
+            <strong
+                id="impressionEarnings"
+                class="source-amount"
+            >
+                ₦0.00
+            </strong>
+
+        </div>
+
+
+        <div class="earnings-source-item">
+
+            <div class="source-item-left">
+
+                <span class="source-icon">
+                    ↗
+                </span>
+
+                <div>
+
+                    <strong>
+                        Clicks
+                    </strong>
+
+                    <span>
+                        Click-based advertising revenue
+                    </span>
+
+                </div>
+
+            </div>
+
+            <strong
+                id="clickEarnings"
+                class="source-amount"
+            >
+                ₦0.00
+            </strong>
+
+        </div>
+
+
+        <div class="earnings-source-item">
+
+            <div class="source-item-left">
+
+                <span class="source-icon">
+                    ▦
+                </span>
+
+                <div>
+
+                    <strong>
+                        Other
+                    </strong>
+
+                    <span>
+                        Other eligible publisher revenue
+                    </span>
+
+                </div>
+
+            </div>
+
+            <strong
+                id="otherEarnings"
+                class="source-amount"
+            >
+                ₦0.00
+            </strong>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="breakdown-total">
+
+        <span>
+            Total
+        </span>
+
+        <strong id="breakdownTotal">
+            ₦0.00
+        </strong>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<!-- ==================================================
+     RECENT EARNINGS
+=================================================== -->
+
+<div class="dashboard-card recent-earnings-card">
+
+
+    <div class="card-header recent-earnings-header">
+
+        <div>
+
+            <span class="card-eyebrow">
+                ACTIVITY
+            </span>
+
+            <h3>
+                Recent Earnings
+            </h3>
+
+            <p>
+                Your latest confirmed and pending
+                earnings activity.
+            </p>
+
+        </div>
+
+
+        <a
+            href="publisher-transactions.html"
+            class="view-all-link"
+        >
+            View Transactions
+        </a>
+
+    </div>
+
+
+    <!-- ==================================================
+         DESKTOP TABLE
+    =================================================== -->
+
+    <div
+        id="earningsTableContainer"
+        class="earnings-table-container"
+    >
+
+        <table class="earnings-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Date
+                    </th>
+
+                    <th>
+                        Website
+                    </th>
+
+                    <th>
+                        Source
+                    </th>
+
+                    <th>
+                        Impressions
+                    </th>
+
+                    <th>
+                        Clicks
+                    </th>
+
+                    <th>
+                        Amount
+                    </th>
+
+                    <th>
+                        Status
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="earningsTableBody">
+
+                <tr
+                    id="earningsLoadingRow"
+                    class="earnings-loading-row"
+                >
+
+                    <td colspan="7">
+
+                        <div class="table-loading">
+
+                            <span class="loading-spinner"></span>
+
+                            <span>
+                                Loading earnings...
+                            </span>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- ==================================================
+         MOBILE EARNINGS LIST
+    =================================================== -->
+
+    <div
+        id="earningsMobileList"
+        class="earnings-mobile-list"
+    ></div>
+
+
+    <!-- ==================================================
+         EMPTY STATE
+    =================================================== -->
+
+    <div
+        id="earningsEmptyState"
+        class="earnings-empty-state hidden"
+    >
+
+        <div class="empty-state-icon">
+            ₦
+        </div>
+
+        <h3>
+            No Earnings Yet
+        </h3>
+
+        <p>
+            Your earnings will appear here when your
+            approved ad placements begin generating revenue.
+        </p>
+
+        <a
+            href="publisher-placements.html"
+            class="empty-state-button"
+        >
+            View Ad Placements
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     EARNINGS INFORMATION
+=================================================== -->
+
+<div class="earnings-information-grid">
+
+
+    <div class="information-card">
+
+        <div class="information-icon">
+            ✓
+        </div>
+
+        <div>
+
+            <strong>
+                Available Earnings
+            </strong>
+
+            <p>
+                Available earnings represent confirmed
+                revenue that is eligible for withdrawal
+                according to Zongo payment requirements.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="information-card">
+
+        <div class="information-icon">
+            ◷
+        </div>
+
+        <div>
+
+            <strong>
+                Pending Earnings
+            </strong>
+
+            <p>
+                Pending earnings are revenue that has been
+                recorded but has not yet completed the
+                required confirmation process.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="information-card">
+
+        <div class="information-icon">
+            ?
+        </div>
+
+        <div>
+
+            <strong>
+                Need Help?
+            </strong>
+
+            <p>
+                If you believe your earnings are incorrect,
+                contact the Zongo support team with your
+                website and placement details.
+            </p>
+
+            <a href="publisher-support.html">
+                Contact Support
+            </a>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+</section>
+
+
+</main>
+
+</div>
+
+
+<!-- ==========================================================
+     JAVASCRIPT
+=========================================================== -->
+
+<script type="module">
+
+    import {
+        initializePublisherEarnings
+    } from "./publisher-earnings.js";
+
+    initializePublisherEarnings();
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="Get help and contact Zongo support."
+    >
+
+    <title>Publisher Support | Zongo</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-support.css"
+    >
+
+</head>
+
+<body>
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- ======================================================
+         SIDEBAR
+    ======================================================= -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+
+                <span class="logo-mark">
+                    A
+                </span>
+
+                <span class="logo-text">
+                    Zongo
+                </span>
+
+            </a>
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- ==================================================
+             SIDEBAR PROFILE
+        =================================================== -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             NAVIGATION
+        =================================================== -->
+
+        <nav class="sidebar-navigation">
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◫
+                </span>
+
+                <span>
+                    My Websites
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ＋
+                </span>
+
+                <span>
+                    Add Website
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Ad Placements
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Ad Code
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ₦
+                </span>
+
+                <span>
+                    Earnings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⇩
+                </span>
+
+                <span>
+                    Withdrawals
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ↔
+                </span>
+
+                <span>
+                    Transactions
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◉
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item active"
+            >
+
+                <span class="navigation-icon">
+                    ?
+                </span>
+
+                <span>
+                    Support
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- ==================================================
+             SIDEBAR FOOTER
+        =================================================== -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+
+                <span class="navigation-icon">
+                    ⇥
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================================
+         MAIN CONTENT
+    ======================================================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- ==================================================
+             HEADER
+        =================================================== -->
+
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open menu"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>
+                        Publisher
+                    </span>
+
+                    <h1>
+                        Support
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================================
+             PAGE CONTENT
+        =================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- ==================================================
+                 PAGE INTRO
+            =================================================== -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        HELP CENTER
+                    </span>
+
+                    <h2>
+                        How Can We Help?
+                    </h2>
+
+                    <p>
+                        Find answers to common questions or contact
+                        the Zongo support team for assistance.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 SUPPORT LAYOUT
+            =================================================== -->
+
+            <div class="support-layout">
+
+
+                <!-- ==================================================
+                     CONTACT SUPPORT
+                =================================================== -->
+
+                <div class="support-card contact-support-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                CONTACT SUPPORT
+                            </span>
+
+                            <h3>
+                                Send Us a Message
+                            </h3>
+
+                            <p>
+                                Tell us what you need help with and
+                                our support team will review your request.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="supportFormMessage"
+                        class="form-message hidden"
+                        role="alert"
+                    ></div>
+
+
+                    <form
+                        id="supportForm"
+                        novalidate
+                    >
+
+
+                        <!-- ==================================================
+                             CATEGORY
+                        =================================================== -->
+
+                        <div class="form-group">
+
+                            <label for="supportCategory">
+                                Support Category
+                            </label>
+
+                            <select
+                                id="supportCategory"
+                                name="category"
+                                required
+                            >
+
+                                <option
+                                    value=""
+                                >
+                                    Select a category
+                                </option>
+
+                                <option
+                                    value="account"
+                                >
+                                    Account
+                                </option>
+
+                                <option
+                                    value="website"
+                                >
+                                    Website
+                                </option>
+
+                                <option
+                                    value="placement"
+                                >
+                                    Ad Placement
+                                </option>
+
+                                <option
+                                    value="ad-code"
+                                >
+                                    Ad Code
+                                </option>
+
+                                <option
+                                    value="earnings"
+                                >
+                                    Earnings
+                                </option>
+
+                                <option
+                                    value="withdrawal"
+                                >
+                                    Withdrawal
+                                </option>
+
+                                <option
+                                    value="technical"
+                                >
+                                    Technical Issue
+                                </option>
+
+                                <option
+                                    value="other"
+                                >
+                                    Other
+                                </option>
+
+                            </select>
+
+                            <div
+                                id="supportCategoryError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- ==================================================
+                             SUBJECT
+                        =================================================== -->
+
+                        <div class="form-group">
+
+                            <label for="supportSubject">
+                                Subject
+                            </label>
+
+                            <input
+                                type="text"
+                                id="supportSubject"
+                                name="subject"
+                                maxlength="120"
+                                placeholder="What do you need help with?"
+                                required
+                            >
+
+                            <small class="field-help">
+                                Keep your subject short and specific.
+                            </small>
+
+                            <div
+                                id="supportSubjectError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- ==================================================
+                             MESSAGE
+                        =================================================== -->
+
+                        <div class="form-group">
+
+                            <label for="supportMessage">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="supportMessage"
+                                name="message"
+                                rows="7"
+                                maxlength="2000"
+                                placeholder="Describe your issue or question..."
+                                required
+                            ></textarea>
+
+                            <div class="textarea-footer">
+
+                                <small class="field-help">
+                                    Please provide enough information
+                                    for us to understand the issue.
+                                </small>
+
+                                <span
+                                    id="supportMessageCounter"
+                                    class="character-counter"
+                                >
+                                    0 / 2000
+                                </span>
+
+                            </div>
+
+                            <div
+                                id="supportMessageError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- ==================================================
+                             FORM ACTIONS
+                        =================================================== -->
+
+                        <div class="form-actions">
+
+                            <button
+                                id="submitSupportButton"
+                                class="submit-button"
+                                type="submit"
+                            >
+
+                                <span id="submitSupportButtonText">
+                                    Send Message
+                                </span>
+
+                                <span
+                                    id="submitSupportButtonLoader"
+                                    class="submit-loader hidden"
+                                ></span>
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- ==================================================
+                     SUPPORT INFORMATION
+                =================================================== -->
+
+                <aside class="support-side-column">
+
+
+                    <!-- ==================================================
+                         QUICK HELP
+                    =================================================== -->
+
+                    <div class="support-card quick-help-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-eyebrow">
+                                    QUICK HELP
+                                </span>
+
+                                <h3>
+                                    Common Questions
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="faq-list">
+
+
+                            <details class="faq-item">
+
+                                <summary>
+                                    How do I add my website?
+                                </summary>
+
+                                <p>
+                                    Open My Websites or Add Website
+                                    from the publisher menu and submit
+                                    your website for review.
+                                </p>
+
+                            </details>
+
+
+                            <details class="faq-item">
+
+                                <summary>
+                                    Why is my website pending?
+                                </summary>
+
+                                <p>
+                                    New websites are reviewed before
+                                    they can be used for active
+                                    advertising placements.
+                                </p>
+
+                            </details>
+
+
+                            <details class="faq-item">
+
+                                <summary>
+                                    How do I create an ad placement?
+                                </summary>
+
+                                <p>
+                                    Once your website has been approved,
+                                    open Ad Placements and create a new
+                                    placement for that website.
+                                </p>
+
+                            </details>
+
+
+                            <details class="faq-item">
+
+                                <summary>
+                                    Where do I get my ad code?
+                                </summary>
+
+                                <p>
+                                                                        After your placement becomes active,
+                                    use the Ad Code section to generate
+                                    the code for your website.
+                                </p>
+
+                            </details>
+
+
+                            <details class="faq-item">
+
+                                <summary>
+                                    When can I withdraw my earnings?
+                                </summary>
+
+                                <p>
+                                    Withdrawal eligibility depends on
+                                    your available balance and Zongo
+                                    payment requirements.
+                                </p>
+
+                            </details>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         SUPPORT NOTICE
+                    =================================================== -->
+
+                    <div class="support-card support-notice-card">
+
+                        <div class="support-notice-icon">
+                            ?
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Need More Help?
+                            </h3>
+
+                            <p>
+                                Include your website name, placement
+                                name, error message, and any relevant
+                                details when contacting support.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         SUPPORT STATUS
+                    =================================================== -->
+
+                    <div class="support-card support-status-card">
+
+                        <div class="status-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Support Available
+                            </strong>
+
+                            <span>
+                                Submit a support request and check this
+                                page for updates.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ==========================================================
+     JAVASCRIPT
+=========================================================== -->
+
+<script type="module">
+
+    import {
+        initializePublisherSupport
+    } from "./publisher-support.js";
+
+    initializePublisherSupport();
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="Withdraw your Zongo publisher earnings securely."
+    >
+
+    <title>Publisher Withdrawal | Zongo</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-withdrawal.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================================
+     DASHBOARD APP
+========================================================== -->
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+
+    <!-- ======================================================
+         SIDEBAR OVERLAY
+    ======================================================= -->
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- ======================================================
+         SIDEBAR
+    ======================================================= -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+
+        <!-- ==================================================
+             SIDEBAR HEADER
+        =================================================== -->
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+
+                <span class="logo-mark">
+                    A
+                </span>
+
+                <span class="logo-text">
+                    Zongo
+                </span>
+
+            </a>
+
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close navigation"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- ==================================================
+             SIDEBAR PROFILE
+        =================================================== -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+
+            <div class="profile-information">
+
+                <strong
+                    id="sidebarProfileName"
+                    class="profile-name"
+                >
+                    Publisher
+                </strong>
+
+                <span class="profile-role">
+                    Publisher
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             SIDEBAR NAVIGATION
+        =================================================== -->
+
+        <nav
+            class="sidebar-navigation"
+            aria-label="Publisher navigation"
+        >
+
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◫
+                </span>
+
+                <span>
+                    Websites
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Placements
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Ad Code
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    $
+                </span>
+
+                <span>
+                    Earnings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-withdrawal.html"
+                class="navigation-item active"
+            >
+
+                <span class="navigation-icon">
+                    ⇩
+                </span>
+
+                <span>
+                    Withdrawal
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⇄
+                </span>
+
+                <span>
+                    Transactions
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◉
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ?
+                </span>
+
+                <span>
+                    Support
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- ==================================================
+             SIDEBAR FOOTER
+        =================================================== -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+
+                <span class="navigation-icon">
+                    ⇥
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </button>
+
+        </div>
+
+
+    </aside>
+
+
+    <!-- ======================================================
+         MAIN
+    ======================================================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- ==================================================
+             HEADER
+        =================================================== -->
+
+        <header class="dashboard-header">
+
+
+            <div class="header-left">
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-controls="dashboardSidebar"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>
+                        Publisher
+                    </span>
+
+                    <h1>
+                        Withdrawal
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <!-- ==========================================
+                     NOTIFICATION
+                =========================================== -->
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <!-- ==========================================
+                     HEADER PROFILE
+                =========================================== -->
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span
+                        id="headerProfileName"
+                        class="header-profile-name"
+                    >
+                        Publisher
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+        <!-- ==================================================
+             PAGE CONTENT
+        =================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- ==================================================
+                 PAGE INTRO
+            =================================================== -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        PAYOUTS
+                    </span>
+
+                    <h2>
+                        Withdraw your earnings
+                    </h2>
+
+                    <p>
+                        Request a payout from your available
+                        Zongo publisher balance.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 BALANCE SUMMARY
+            =================================================== -->
+
+            <div class="withdrawal-summary-grid">
+
+
+                <!-- ==============================================
+                     AVAILABLE BALANCE
+                =============================================== -->
+
+                <div
+                    class="withdrawal-balance-card available-balance-card"
+                >
+
+                    <div class="withdrawal-card-top">
+
+                        <div>
+
+                            <span class="withdrawal-card-label">
+                                Available Balance
+                            </span>
+
+                            <h3 id="availableBalance">
+                                $0.00
+                            </h3>
+
+                        </div>
+
+
+                        <div class="withdrawal-card-icon">
+                            $
+                        </div>
+
+                    </div>
+
+
+                    <p id="availableBalanceDescription">
+                        Available for withdrawal
+                    </p>
+
+                </div>
+
+
+                <!-- ==============================================
+                     PENDING WITHDRAWALS
+                =============================================== -->
+
+                <div
+                    class="withdrawal-balance-card pending-balance-card"
+                >
+
+                    <div class="withdrawal-card-top">
+
+                        <div>
+
+                            <span class="withdrawal-card-label">
+                                Pending
+                            </span>
+
+                            <h3 id="pendingWithdrawals">
+                                $0.00
+                            </h3>
+
+                        </div>
+
+
+                        <div class="withdrawal-card-icon">
+                            ◷
+                        </div>
+
+                    </div>
+
+
+                    <p>
+                        Withdrawal requests being processed
+                    </p>
+
+                </div>
+
+
+                <!-- ==============================================
+                     TOTAL WITHDRAWN
+                =============================================== -->
+
+                <div
+                    class="withdrawal-balance-card withdrawn-balance-card"
+                >
+
+                    <div class="withdrawal-card-top">
+
+                        <div>
+
+                            <span class="withdrawal-card-label">
+                                Total Withdrawn
+                            </span>
+
+                            <h3 id="totalWithdrawn">
+                                $0.00
+                            </h3>
+
+                        </div>
+
+
+                        <div class="withdrawal-card-icon">
+                            ✓
+                        </div>
+
+                    </div>
+
+
+                    <p>
+                        Successfully paid earnings
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ==================================================
+                 WITHDRAWAL GRID
+            =================================================== -->
+
+            <div class="withdrawal-main-grid">
+
+
+                <!-- ==================================================
+                     WITHDRAWAL FORM CARD
+                =================================================== -->
+
+                <section class="dashboard-card withdrawal-form-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                REQUEST PAYOUT
+                            </span>
+
+                            <h2>
+                                Withdraw earnings
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==============================================
+                         FORM MESSAGE
+                    =============================================== -->
+
+                    <div
+                        id="withdrawalFormMessage"
+                        class="form-message hidden"
+                        role="alert"
+                    ></div>
+
+
+                    <!-- ==============================================
+                         WITHDRAWAL FORM
+                    =============================================== -->
+
+                    <form
+                        id="withdrawalForm"
+                        novalidate
+                    >
+
+
+                        <!-- ==========================================
+                             AMOUNT
+                        =========================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="withdrawalAmount"
+                            >
+                                Withdrawal Amount
+                            </label>
+
+
+                            <div class="amount-input-wrapper">
+
+                                <span class="currency-symbol">
+                                    $
+                                </span>
+
+                                <input
+                                    id="withdrawalAmount"
+                                    name="withdrawalAmount"
+                                    type="number"
+                                    min="0"
+                                    step="0.01"
+                                    inputmode="decimal"
+                                    placeholder="0.00"
+                                    autocomplete="off"
+                                >
+
+                            </div>
+
+
+                            <div class="input-helper-row">
+
+                                <small>
+                                    Minimum withdrawal:
+                                    <strong id="minimumWithdrawal">
+                                        $10.00
+                                    </strong>
+                                </small>
+
+                                <button
+                                    id="withdrawMaximumButton"
+                                    class="maximum-button"
+                                    type="button"
+                                >
+                                    Use maximum
+                                </button>
+
+                            </div>
+
+
+                            <p
+                                id="withdrawalAmountError"
+                                class="field-error"
+                            ></p>
+
+                        </div>
+
+
+                        <!-- ==========================================
+                             WITHDRAWAL METHOD
+                        =========================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="withdrawalMethod"
+                            >
+                                Withdrawal Method
+                            </label>
+
+
+                            <select
+                                id="withdrawalMethod"
+                                name="withdrawalMethod"
+                            >
+
+                                <option value="">
+                                    Select withdrawal method
+                                </option>
+
+                                <option value="bank_transfer">
+                                    Bank Transfer
+                                </option>
+
+                            </select>
+
+
+                            <p
+                                id="withdrawalMethodError"
+                                class="field-error"
+                            ></p>
+
+                        </div>
+
+
+                        <!-- ==========================================
+                             BANK DETAILS
+                        =========================================== -->
+
+                        <div
+                            id="bankDetailsSection"
+                            class="bank-details-section"
+                        >
+
+
+                            <div class="section-heading">
+
+                                <h3>
+                                    Bank account details
+                                </h3>
+
+                                <p>
+                                    Enter the account where you want
+                                    your earnings sent.
+                                </p>
+
+                            </div>
+                                               <!-- ======================================
+                                 BANK NAME
+                            ======================================= -->
+
+                            <div class="form-group">
+
+                                <label
+                                    for="bankName"
+                                >
+                                    Bank Name
+                                </label>
+
+
+                                <input
+                                    id="bankName"
+                                    name="bankName"
+                                    type="text"
+                                    placeholder="Enter bank name"
+                                    autocomplete="organization"
+                                >
+
+
+                                <p
+                                    id="bankNameError"
+                                    class="field-error"
+                                ></p>
+
+                            </div>
+
+
+                            <!-- ======================================
+                                 ACCOUNT NAME
+                            ======================================= -->
+
+                            <div class="form-group">
+
+                                <label
+                                    for="accountName"
+                                >
+                                    Account Name
+                                </label>
+
+
+                                <input
+                                    id="accountName"
+                                    name="accountName"
+                                    type="text"
+                                    placeholder="Enter account name"
+                                    autocomplete="name"
+                                >
+
+
+                                <p
+                                    id="accountNameError"
+                                    class="field-error"
+                                ></p>
+
+                            </div>
+
+
+                            <!-- ======================================
+                                 ACCOUNT NUMBER
+                            ======================================= -->
+
+                            <div class="form-group">
+
+                                <label
+                                    for="accountNumber"
+                                >
+                                    Account Number
+                                </label>
+
+
+                                <input
+                                    id="accountNumber"
+                                    name="accountNumber"
+                                    type="text"
+                                    inputmode="numeric"
+                                    maxlength="20"
+                                    placeholder="Enter account number"
+                                    autocomplete="off"
+                                >
+
+
+                                <p
+                                    id="accountNumberError"
+                                    class="field-error"
+                                ></p>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- ==========================================
+                             SAVE ACCOUNT
+                        =========================================== -->
+
+                        <label class="checkbox-field">
+
+                            <input
+                                id="saveWithdrawalDetails"
+                                type="checkbox"
+                            >
+
+                            <span class="checkbox-custom"></span>
+
+                            <span>
+                                Save these withdrawal details
+                                for future requests
+                            </span>
+
+                        </label>
+
+
+                        <!-- ==========================================
+                             TERMS
+                        =========================================== -->
+
+                        <label class="checkbox-field">
+
+                            <input
+                                id="withdrawalAgreement"
+                                type="checkbox"
+                            >
+
+                            <span class="checkbox-custom"></span>
+
+                            <span>
+                                I confirm that the withdrawal
+                                information provided is correct.
+                            </span>
+
+                        </label>
+
+
+                        <p
+                            id="withdrawalAgreementError"
+                            class="field-error"
+                        ></p>
+
+
+                        <!-- ==========================================
+                             SUBMIT BUTTON
+                        =========================================== -->
+
+                        <button
+                            id="submitWithdrawalButton"
+                            class="primary-action-button withdrawal-submit-button"
+                            type="submit"
+                        >
+
+                            <span id="submitWithdrawalButtonText">
+                                Request Withdrawal
+                            </span>
+
+                            <span
+                                id="submitWithdrawalButtonLoader"
+                                class="button-loader hidden"
+                            ></span>
+
+                        </button>
+
+
+                    </form>
+
+
+                </section>
+
+
+                <!-- ==================================================
+                     WITHDRAWAL INFORMATION
+                =================================================== -->
+
+                <aside class="withdrawal-information-column">
+
+
+                    <!-- ==============================================
+                         HOW IT WORKS
+                    =============================================== -->
+
+                    <section
+                        class="dashboard-card information-card"
+                    >
+
+                        <div class="information-icon">
+                            $
+                        </div>
+
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                HOW IT WORKS
+                            </span>
+
+                            <h3>
+                                Withdrawal process
+                            </h3>
+
+                        </div>
+
+
+                        <ol class="withdrawal-steps">
+
+                            <li>
+
+                                <span>
+                                    1
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Enter an amount
+                                    </strong>
+
+                                    <p>
+                                        Choose the amount you want
+                                        to withdraw.
+                                    </p>
+
+                                </div>
+
+                            </li>
+
+
+                            <li>
+
+                                <span>
+                                    2
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Provide payment details
+                                    </strong>
+
+                                    <p>
+                                        Add the bank account where
+                                        you want to receive payment.
+                                    </p>
+
+                                </div>
+
+                            </li>
+
+
+                            <li>
+
+                                <span>
+                                    3
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Submit your request
+                                    </strong>
+
+                                    <p>
+                                        Your request will be reviewed
+                                        and processed by Zongo.
+                                    </p>
+
+                                </div>
+
+                            </li>
+
+
+                            <li>
+
+                                <span>
+                                    4
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Receive payment
+                                    </strong>
+
+                                    <p>
+                                        Once approved, the payment
+                                        will be sent to your account.
+                                    </p>
+
+                                </div>
+
+                            </li>
+
+                        </ol>
+
+                    </section>
+
+
+                    <!-- ==============================================
+                         WITHDRAWAL NOTICE
+                    =============================================== -->
+
+                    <section
+                        class="dashboard-card withdrawal-notice-card"
+                    >
+
+                        <div class="notice-icon">
+                            !
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Important
+                            </h3>
+
+                            <p>
+                                Make sure your bank account details
+                                are correct before submitting a
+                                withdrawal request.
+                            </p>
+
+                            <p>
+                                Incorrect account information may
+                                delay your payment.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                </aside>
+
+
+            </div>
+
+
+            <!-- ==================================================
+                 WITHDRAWAL HISTORY
+            =================================================== -->
+
+            <section class="dashboard-card withdrawal-history-card">
+
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="card-eyebrow">
+                            PAYOUT HISTORY
+                        </span>
+
+                        <h2>
+                            Recent withdrawals
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ==============================================
+                     DESKTOP TABLE
+                =============================================== -->
+
+                <div
+                    id="withdrawalTableContainer"
+                    class="withdrawal-table-container"
+                >
+
+                    <table class="withdrawal-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Date
+                                </th>
+
+                                <th>
+                                    Amount
+                                </th>
+
+                                <th>
+                                    Method
+                                </th>
+
+                                <th>
+                                    Account
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="withdrawalTableBody">
+
+                            <tr
+                                id="withdrawalLoadingRow"
+                                class="withdrawal-loading-row"
+                            >
+
+                                <td colspan="5">
+
+                                    <div class="table-loading">
+
+                                        <span class="loading-spinner"></span>
+
+                                        <span>
+                                            Loading withdrawals...
+                                        </span>
+
+                                    </div>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- ==============================================
+                     MOBILE LIST
+                =============================================== -->
+
+                <div
+                    id="withdrawalMobileList"
+                    class="withdrawal-mobile-list"
+                ></div>
+
+
+                <!-- ==============================================
+                     EMPTY STATE
+                =============================================== -->
+
+                <div
+                    id="withdrawalEmptyState"
+                    class="withdrawal-empty-state hidden"
+                >
+
+                    <div class="empty-state-icon">
+                        ⇩
+                    </div>
+
+                    <h3>
+                        No withdrawals yet
+                    </h3>
+
+                    <p>
+                        Your withdrawal requests will appear
+                        here after you submit one.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- ==================================================
+                 FOOTNOTE
+            =================================================== -->
+
+            <div class="withdrawal-page-note">
+
+                <span>
+                    Need help?
+                </span>
+
+                <a href="publisher-support.html">
+                    Contact Publisher Support
+                </a>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+</div>
+
+
+<!-- ==========================================================
+     JAVASCRIPT
+========================================================== -->
+
+<script
+    type="module"
+    src="./publisher-withdrawal.js"
+></script>
+
+
+</body>
+
+</html>
+

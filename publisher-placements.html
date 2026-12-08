@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="Manage your Zongo advertising placements."
+    >
+
+    <title>Ad Placements | Zongo Publisher</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-placements.css"
+    >
+
+</head>
+
+<body>
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+    <!-- =====================================================
+         MOBILE SIDEBAR OVERLAY
+    ====================================================== -->
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+                <span class="logo-mark">A</span>
+                <span class="logo-text">Zongo</span>
+            </a>
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- PROFILE -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-navigation">
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">◫</span>
+                <span>My Websites</span>
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">＋</span>
+                <span>Add Website</span>
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item active"
+            >
+                <span class="navigation-icon">▦</span>
+                <span>Ad Placements</span>
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">&lt;/&gt;</span>
+                <span>Ad Code</span>
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">₦</span>
+                <span>Earnings</span>
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">⇩</span>
+                <span>Withdrawals</span>
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">↔</span>
+                <span>Transactions</span>
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">◉</span>
+                <span>Profile</span>
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">?</span>
+                <span>Support</span>
+            </a>
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+                <span class="navigation-icon">⇥</span>
+                <span>Logout</span>
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- =================================================
+             HEADER
+        ================================================== -->
+
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open menu"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>
+                        Publisher
+                    </span>
+
+                    <h1>
+                        Ad Placements
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             PAGE CONTENT
+        ================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- PAGE INTRO -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        WEBSITE MONETIZATION
+                    </span>
+
+                    <h2>
+                        Manage Ad Placements
+                    </h2>
+
+                    <p>
+                        Create and manage advertising spaces
+                        across your approved websites.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="publisher-websites.html"
+                    class="secondary-action-button"
+                >
+                    <span>←</span>
+                    My Websites
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 SUMMARY CARDS
+            ================================================== -->
+
+            <div class="placement-summary-grid">
+
+
+                <div class="summary-card">
+
+                    <div class="summary-card-icon">
+                        ◫
+                    </div>
+
+                    <div class="summary-card-content">
+
+                        <span>
+                            Total Placements
+                        </span>
+
+                        <strong id="totalPlacements">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-card-icon">
+                        ✓
+                    </div>
+
+                    <div class="summary-card-content">
+
+                        <span>
+                            Active
+                        </span>
+
+                        <strong id="activePlacements">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-card-icon">
+                        ◷
+                    </div>
+
+                    <div class="summary-card-content">
+
+                        <span>
+                            Pending
+                        </span>
+
+                        <strong id="pendingPlacements">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-card-icon">
+                        ⊙
+                    </div>
+
+                    <div class="summary-card-content">
+
+                        <span>
+                            Impressions
+                        </span>
+
+                        <strong id="totalImpressions">
+                            0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 WEBSITE FILTER
+            ================================================== -->
+
+            <div class="placements-toolbar">
+
+                <div class="toolbar-left">
+
+                    <label
+                        for="websiteSelect"
+                        class="toolbar-label"
+                    >
+                        Website
+                    </label>
+
+                    <select
+                        id="websiteSelect"
+                        class="website-select"
+                    >
+
+                        <option value="">
+                            Loading websites...
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="toolbar-right">
+
+                    <label
+                        for="placementStatusFilter"
+                        class="toolbar-label"
+                    >
+                        Status
+                    </label>
+
+                    <select
+                        id="placementStatusFilter"
+                        class="status-filter"
+                    >
+
+                        <option value="all">
+                            All Placements
+                        </option>
+
+                        <option value="active">
+                            Active
+                        </option>
+
+                        <option value="pending">
+                            Pending
+                        </option>
+
+                        <option value="paused">
+                            Paused
+                        </option>
+
+                        <option value="rejected">
+                            Rejected
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 WEBSITE INFORMATION
+            ================================================== -->
+
+            <div
+                id="selectedWebsiteCard"
+                class="selected-website-card hidden"
+            >
+
+                <div class="selected-website-information">
+
+                    <div class="website-icon">
+                        ◉
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Selected Website
+                        </span>
+
+                        <strong id="selectedWebsiteName">
+                            —
+                        </strong>
+
+                        <small id="selectedWebsiteDomain">
+                            —
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="selected-website-actions">
+
+                    <a
+                        id="viewWebsiteButton"
+                        href="publisher-websites.html"
+                        class="text-action"
+                    >
+                        View Website
+                    </a>
+
+                    <a
+                        id="addPlacementButton"
+                        href="publisher-add-placement.html"
+                        class="primary-action-button"
+                    >
+                        <span>＋</span>
+                        Add Placement
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 LOADING
+            ================================================== -->
+
+            <div
+                id="placementLoading"
+                class="placement-loading"
+            >
+
+                <div class="loading-spinner"></div>
+
+                <p>
+                    Loading placements...
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 ERROR
+            ================================================== -->
+
+            <div
+                id="placementErrorState"
+                class="placement-error-state hidden"
+            >
+
+                <div class="error-icon">
+                    !
+                </div>
+
+                <h3>
+                    Unable to load placements
+                </h3>
+
+                <p id="placementErrorMessage">
+                    Something went wrong while loading
+                    your placements.
+                </p>
+
+                <button
+                    id="retryPlacementButton"
+                    class="primary-action-button"
+                    type="button"
+                >
+                    Try Again
+                </button>
+
+            </div>
+
+
+            <!-- =================================================
+                 EMPTY
+            ================================================== -->
+
+            <div
+                id="placementEmptyState"
+                class="placement-empty-state hidden"
+            >
+
+                <div class="empty-icon">
+                    ▦
+                </div>
+
+                <h3>
+                    No ad placements yet
+                </h3>
+
+                <p>
+                    Create an advertising placement on this
+                    website to start showing Zongo ads.
+                </p>
+
+                <a
+                    id="emptyAddPlacementButton"
+                    href="publisher-add-placement.html"
+                    class="primary-action-button"
+                >
+                    <span>＋</span>
+                    Add Placement
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 PLACEMENT LIST
+            ================================================== -->
+
+            <div
+                id="placementList"
+                class="placement-list"
+            >
+            </div>
+
+
+            <!-- =================================================
+                 PLACEMENT INFORMATION
+            ================================================== -->
+
+            <div class="placement-info-card">
+
+                <div class="info-card-icon">
+                    ℹ
+                </div>
+
+                <div class="info-card-content">
+
+                    <h3>
+                        About Ad Placements
+                    </h3>
+
+                    <p>
+                        A placement represents a specific
+                        advertising location on your website,
+                        such as a header, sidebar, article,
+                        or content area.
+                    </p>
+
+                    <div class="info-points">
+
+                        <div class="info-point">
+
+                            <span>1</span>
+
+                            <p>
+                                Create a placement for a specific
+                                location on your approved website.
+                            </p>
+
+                        </div>
+
+
+                        <div class="info-point">
+
+                            <span>2</span>
+
+                            <p>
+                                Choose the advertising formats
+                                and sizes that your placement supports.
+                            </p>
+
+                        </div>
+
+
+                        <div class="info-point">
+
+                            <span>3</span>
+
+                            <p>
+                                Once approved and active, generate
+                                your Zongo ad code.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================== -->
+
+<script type="module">
+
+    import {
+        initializePublisherPlacements
+    } from "./publisher-placements.js";
+
+
+    initializePublisherPlacements();
+
+</script>
+
+</body>
+
+</html>

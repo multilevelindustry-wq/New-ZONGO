@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="Manage your Zongo publisher account settings."
+    >
+
+    <title>Publisher Settings | Zongo</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-settings.css"
+    >
+
+</head>
+
+<body>
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- ======================================================
+         SIDEBAR
+    ======================================================= -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+
+                <span class="logo-mark">
+                    A
+                </span>
+
+                <span class="logo-text">
+                    Zongo
+                </span>
+
+            </a>
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- ==================================================
+             SIDEBAR PROFILE
+        =================================================== -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             NAVIGATION
+        =================================================== -->
+
+        <nav class="sidebar-navigation">
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◫
+                </span>
+
+                <span>
+                    My Websites
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ＋
+                </span>
+
+                <span>
+                    Add Website
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Ad Placements
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Ad Code
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ₦
+                </span>
+
+                <span>
+                    Earnings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⇩
+                </span>
+
+                <span>
+                    Withdrawals
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ↔
+                </span>
+
+                <span>
+                    Transactions
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◉
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item active"
+            >
+
+                <span class="navigation-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ?
+                </span>
+
+                <span>
+                    Support
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- ==================================================
+             SIDEBAR FOOTER
+        =================================================== -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+
+                <span class="navigation-icon">
+                    ⇥
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ======================================================
+         MAIN
+    ======================================================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- ==================================================
+             HEADER
+        =================================================== -->
+
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open menu"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>
+                        Publisher
+                    </span>
+
+                    <h1>
+                        Settings
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================================
+             PAGE CONTENT
+        =================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- ==================================================
+                 PAGE INTRO
+            =================================================== -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        ACCOUNT PREFERENCES
+                    </span>
+
+                    <h2>
+                        Settings
+                    </h2>
+
+                    <p>
+                        Manage your publisher account preferences
+                        and security settings.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 SETTINGS LAYOUT
+            =================================================== -->
+
+            <div class="settings-layout">
+
+
+                <!-- ==================================================
+                     ACCOUNT SETTINGS
+                =================================================== -->
+
+                <div class="settings-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                ACCOUNT
+                            </span>
+
+                            <h3>
+                                Account Settings
+                            </h3>
+
+                            <p>
+                                Manage your basic account preferences.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="accountSettingsMessage"
+                        class="form-message hidden"
+                        role="alert"
+                    ></div>
+
+
+                    <div class="settings-list">
+
+
+                        <!-- DISPLAY NAME -->
+
+                        <div class="setting-item">
+
+                            <div class="setting-information">
+
+                                <div class="setting-icon">
+                                    ◉
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Display Name
+                                    </strong>
+
+                                    <span>
+                                        Manage the name shown on your
+                                        publisher account.
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <a
+                                href="publisher-profile.html"
+                                class="setting-action"
+                            >
+                                Edit
+                            </a>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="setting-item">
+
+                            <div class="setting-information">
+
+                                <div class="setting-icon">
+                                    @
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Email Address
+                                    </strong>
+
+                                    <span id="settingsEmail">
+                                        —
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <span
+                                id="emailVerificationStatus"
+                                class="setting-status"
+                            >
+                                Verified
+                            </span>
+
+                        </div>
+
+
+                        <!-- ACCOUNT ROLE -->
+
+                        <div class="setting-item">
+
+                            <div class="setting-information">
+
+                                <div class="setting-icon">
+                                    ◈
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Account Role
+                                    </strong>
+
+                                    <span>
+                                        Your account is registered as a
+                                        publisher.
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <span class="setting-status neutral">
+                                Publisher
+                            </span>
+
+                        </div>
+
+
+                        <!-- ACCOUNT STATUS -->
+
+                        <div class="setting-item">
+
+                            <div class="setting-information">
+
+                                <div class="setting-icon">
+                                    ✓
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Account Status
+                                    </strong>
+
+                                    <span>
+                                        Current status of your
+                                        publisher account.
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <span
+                                id="settingsAccountStatus"
+                                class="setting-status"
+                            >
+                                Active
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ==================================================
+                     NOTIFICATION SETTINGS
+                =================================================== -->
+
+                <div class="settings-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                NOTIFICATIONS
+                            </span>
+
+                            <h3>
+                                Notification Preferences
+                            </h3>
+
+                            <p>
+                                Choose which account notifications you
+                                want to receive.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="notificationSettingsMessage"
+                        class="form-message hidden"
+                        role="alert"
+                    ></div>
+
+
+                    <form
+                        id="notificationSettingsForm"
+                    >
+
+                        <div class="settings-list">
+
+
+                            <div class="setting-item">
+
+                                <div class="setting-information">
+
+                                    <div class="setting-icon">
+                                        ✉
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Email Notifications
+                                        </strong>
+
+                                        <span>
+                                            Receive important account
+                                            notifications by email.
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                                <label class="toggle-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        id="emailNotifications"
+                                        checked
+                                    >
+
+                                    <span class="toggle-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="setting-item">
+
+                                <div class="setting-information">
+
+                                    <div class="setting-icon">
+                                        $
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Earnings Notifications
+                                        </strong>
+
+                                        <span>
+                                            Get notified about important
+                                            earnings activity.
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                                <label class="toggle-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        id="earningsNotifications"
+                                        checked
+                                    >
+
+                                    <span class="toggle-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="setting-item">
+
+                                <div class="setting-information">
+
+                                    <div class="setting-icon">
+                                        ◇
+                                    </div>
+
+                                    <div>
+
+                                        <strong>
+                                            Placement Notifications
+                                        </strong>
+
+                                        <span>
+                                            Receive updates about your
+                                            ad placements.
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                                <label class="toggle-switch">
+
+                                    <input
+                                        type="checkbox"
+                                        id="placementNotifications"
+                                        checked
+                                    >
+
+                                    <span class="toggle-slider"></span>
+
+                                </label>
+
+                            </div>
+
+
+                           <div class="setting-item">
+
+    <div class="setting-information">
+
+        <div class="setting-icon">
+            !
+        </div>
+
+        <div>
+
+            <strong>
+                Account Alerts
+            </strong>
+
+            <span>
+                Receive important security
+                and account alerts.
+            </span>
+
+        </div>
+
+    </div>
+
+    <label class="toggle-switch">
+
+        <input
+            type="checkbox"
+            id="accountAlerts"
+            checked
+        >
+
+        <span class="toggle-slider"></span>
+
+    </label>
+
+</div>
+
+</div>
+
+
+<div class="form-actions">
+
+    <button
+        id="saveNotificationSettingsButton"
+        class="submit-button"
+        type="submit"
+    >
+
+        <span id="saveNotificationSettingsText">
+            Save Preferences
+        </span>
+
+        <span
+            id="saveNotificationSettingsLoader"
+            class="submit-loader hidden"
+        ></span>
+
+    </button>
+
+</div>
+
+</form>
+
+</div>
+
+
+<!-- ==================================================
+     SECURITY SETTINGS
+=================================================== -->
+
+<div class="settings-card">
+
+    <div class="card-header">
+
+        <div>
+
+            <span class="card-eyebrow">
+                SECURITY
+            </span>
+
+            <h3>
+                Security Settings
+            </h3>
+
+            <p>
+                Protect your Zongo publisher account.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div
+        id="securitySettingsMessage"
+        class="form-message hidden"
+        role="alert"
+    ></div>
+
+
+    <div class="settings-list">
+
+
+        <!-- PASSWORD -->
+
+        <div class="setting-item">
+
+            <div class="setting-information">
+
+                <div class="setting-icon">
+                    🔒
+                </div>
+
+                <div>
+
+                    <strong>
+                        Password
+                    </strong>
+
+                    <span>
+                        Request a password reset email
+                        to change your password.
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button
+                id="resetPasswordButton"
+                class="setting-action-button"
+                type="button"
+            >
+                Change
+            </button>
+
+        </div>
+
+
+        <!-- EMAIL VERIFICATION -->
+
+        <div class="setting-item">
+
+            <div class="setting-information">
+
+                <div class="setting-icon">
+                    ✓
+                </div>
+
+                <div>
+
+                    <strong>
+                        Email Verification
+                    </strong>
+
+                    <span>
+                        Keep your email address verified
+                        to maintain account access.
+                    </span>
+
+                </div>
+
+            </div>
+
+            <span
+                id="securityVerificationStatus"
+                class="setting-status"
+            >
+                Verified
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==================================================
+     DANGER ZONE
+=================================================== -->
+
+<div class="settings-card danger-card">
+
+    <div class="card-header">
+
+        <div>
+
+            <span class="card-eyebrow danger-eyebrow">
+                ACCOUNT CONTROL
+            </span>
+
+            <h3>
+                Account Information
+            </h3>
+
+            <p>
+                Important information about your
+                publisher account.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="danger-information">
+
+        <div class="danger-icon">
+            !
+        </div>
+
+        <div>
+
+            <strong>
+                Need to close your account?
+            </strong>
+
+            <p>
+                Account closure is handled by Zongo
+                support to help protect your websites,
+                earnings and payment information.
+            </p>
+
+            <a
+                href="publisher-support.html"
+                class="support-link"
+            >
+                Contact Support
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<!-- ==========================================================
+     JAVASCRIPT
+=========================================================== -->
+
+<script type="module">
+
+    import {
+        initializePublisherSettings
+    } from "./publisher-settings.js";
+
+    initializePublisherSettings();
+
+</script>
+
+</body>
+
+</html>
+

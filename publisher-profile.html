@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="Manage your Zongo publisher profile."
+    >
+
+    <title>Publisher Profile | Zongo</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-profile.css"
+    >
+
+</head>
+
+<body>
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+
+    <!-- =====================================================
+         MOBILE SIDEBAR OVERLAY
+    ====================================================== -->
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+
+                <span class="logo-mark">A</span>
+
+                <span class="logo-text">
+                    Zongo
+                </span>
+
+            </a>
+
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- PROFILE -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-navigation">
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">◫</span>
+                <span>My Websites</span>
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">＋</span>
+                <span>Add Website</span>
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">▦</span>
+                <span>Ad Placements</span>
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">&lt;/&gt;</span>
+                <span>Ad Code</span>
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">₦</span>
+                <span>Earnings</span>
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">⇩</span>
+                <span>Withdrawals</span>
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">↔</span>
+                <span>Transactions</span>
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item active"
+            >
+                <span class="navigation-icon">◉</span>
+                <span>Profile</span>
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item"
+            >
+                <span class="navigation-icon">?</span>
+                <span>Support</span>
+            </a>
+
+        </nav>
+
+
+        <!-- LOGOUT -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+
+                <span class="navigation-icon">⇥</span>
+
+                <span>Logout</span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open menu"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>Publisher</span>
+
+                    <h1>
+                        My Profile
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================================
+             PAGE CONTENT
+        ====================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- PAGE INTRO -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        ACCOUNT MANAGEMENT
+                    </span>
+
+                    <h2>
+                        My Profile
+                    </h2>
+
+                    <p>
+                        View and manage your publisher account
+                        information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE LAYOUT -->
+
+            <div class="profile-page-layout">
+
+
+                <!-- PROFILE SUMMARY -->
+
+                <div class="profile-summary-card">
+
+                    <div class="profile-summary-avatar">
+
+                        <div
+                            id="profileAvatar"
+                            class="large-profile-avatar"
+                        >
+                            P
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-summary-information">
+
+                        <h3 id="profileDisplayName">
+                            Publisher
+                        </h3>
+
+                        <p id="profileEmail">
+                            —
+                        </p>
+
+                        <span class="profile-role-badge">
+                            Publisher Account
+                        </span>
+
+                    </div>
+
+
+                    <div class="profile-summary-divider"></div>
+
+
+                    <div class="profile-summary-item">
+
+                        <span>
+                            Account Status
+                        </span>
+
+                        <strong
+                            id="profileAccountStatus"
+                            class="account-status active"
+                        >
+                            Active
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-summary-item">
+
+                        <span>
+                            Member Since
+                        </span>
+
+                        <strong id="profileCreatedAt">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROFILE DETAILS -->
+
+                <div class="profile-details-card">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-eyebrow">
+                                PERSONAL INFORMATION
+                            </span>
+
+                            <h3>
+                                Account Details
+                            </h3>
+
+                            <p>
+                                Your registered account information.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="profileFormMessage"
+                        class="form-message hidden"
+                        role="alert"
+                    ></div>
+
+
+                    <form
+                        id="profileForm"
+                        novalidate
+                    >
+
+
+                        <div class="form-grid">
+
+
+                            <!-- DISPLAY NAME -->
+
+                            <div class="form-group">
+
+                                <label for="profileName">
+                                    Display Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="profileName"
+                                    name="displayName"
+                                    maxlength="80"
+                                    placeholder="Your display name"
+                                    autocomplete="name"
+                                >
+
+                                <small
+                                    id="profileNameHelp"
+                                    class="field-help"
+                                >
+                                    This name will appear on your
+                                    publisher account.
+                                </small>
+
+                                <div
+                                    id="profileNameError"
+                                    class="field-error"
+                                ></div>
+
+                            </div>
+
+
+                            <!-- EMAIL -->
+
+                            <div class="form-group">
+
+                                <label for="profileEmailInput">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="profileEmailInput"
+                                    name="email"
+                                    readonly
+                                >
+
+                                <small
+                                    id="profileEmailHelp"
+                                    class="field-help"
+                                >
+                                    Your email address is managed
+                                    through your authentication account.
+                                </small>
+
+                            </div>
+
+
+                            <!-- ROLE -->
+
+                            <div class="form-group">
+
+                                <label for="profileRole">
+                                    Account Role
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="profileRole"
+                                    value="Publisher"
+                                    readonly
+                                >
+
+                            </div>
+
+
+                            <!-- ACCOUNT STATUS -->
+
+                            <div class="form-group">
+
+                                <label for="profileStatus">
+                                    Account Status
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="profileStatus"
+                                    value="Active"
+                                    readonly
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ACTIONS -->
+
+                        <div class="form-actions">
+
+                            <button
+                                id="saveProfileButton"
+                                class="submit-button"
+                                type="submit"
+                            >
+
+                                <span id="saveProfileButtonText">
+                                    Save Changes
+                                </span>
+
+                                <span
+                                    id="saveProfileButtonLoader"
+                                    class="submit-loader hidden"
+                                ></span>
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script type="module">
+
+    import {
+        initializePublisherProfile
+    } from "./publisher-profile.js";
+
+    initializePublisherProfile();
+
+</script>
+
+</body>
+
+</html>
+

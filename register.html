@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Create Account | Zongo</title>
+
+    <meta
+        name="description"
+        content="Create an seller or affiliate account on Zongo."
+    >
+
+    <link
+        rel="stylesheet"
+        href="auth.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="auth-page">
+
+
+        <!-- ==================================================
+             HEADER
+        ================================================== -->
+
+        <header class="auth-header">
+
+            <a
+                href="index.html"
+                class="auth-logo"
+            >
+                Zongo
+            </a>
+
+            <div class="auth-header-text">
+
+                Already have an account?
+
+                <a
+                    href="login.html"
+                    class="auth-header-link"
+                >
+                    Login
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================================
+             MAIN
+        ================================================== -->
+
+        <main class="auth-main">
+
+
+            <!-- ==================================================
+                 INTRODUCTION
+            ================================================== -->
+
+            <section class="auth-intro">
+
+                <span class="auth-intro-badge">
+                    Your marketplace starts here
+                </span>
+
+                <h1>
+                    Join the Zongo marketplace.
+Shop, sell and earn together.
+                </h1>
+
+                <p>
+                    Create your Zongo account to discover products, grow your store, or apply to become an approved affiliate. Affiliate accounts are reviewed by our administration team before purchasing or earning commissions.
+                </p>
+
+
+                <div class="auth-benefits">
+
+                    <div class="auth-benefit">
+
+                        <div class="auth-benefit-icon">
+                            ◉
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Seller accounts
+                            </strong>
+
+                            <span>
+                                Create campaigns and connect with affiliates
+                                who can help your business grow.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-benefit">
+
+                        <div class="auth-benefit-icon">
+                            ▣
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Affiliate accounts
+                            </strong>
+
+                            <span>
+                                Offer advertising placements and manage
+                                your affiliate earnings.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-benefit">
+
+                        <div class="auth-benefit-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Easy account setup
+                            </strong>
+
+                            <span>
+                                Register with your email, verify your account,
+                                and access your dashboard.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================================
+                 REGISTER CARD
+            ================================================== -->
+
+            <section class="auth-card">
+
+                <div class="auth-card-heading">
+
+                    <h2>
+                        Create your Zongo account
+                    </h2>
+
+                    <p>
+                        Choose Seller to list products or Affiliate to apply for verified shopping and referral privileges.
+                    </p>
+
+                </div>
+
+
+                <div
+                    id="authMessage"
+                    class="auth-message"
+                    role="alert"
+                ></div>
+
+
+                <form
+                    id="registerForm"
+                    class="auth-form"
+                >
+
+
+                    <!-- ==================================================
+                         ACCOUNT TYPE
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label>
+                            Account type
+                        </label>
+
+                        <div class="role-selector">
+
+
+                            <div class="role-option">
+
+                                <input
+                                    type="radio"
+                                    id="roleSeller"
+                                    name="role"
+                                    value="seller"
+                                    required
+                                >
+
+                                <label for="roleSeller">
+
+                                    <span class="role-icon">
+                                        📢
+                                    </span>
+
+                                    <strong>
+                                        Seller
+                                    </strong>
+
+                                    <span>
+                                        Promote your business
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="role-option">
+
+                                <input
+                                    type="radio"
+                                    id="roleAffiliate"
+                                    name="role"
+                                    value="affiliate"
+                                    required
+                                >
+
+                                <label for="roleAffiliate">
+
+                                    <span class="role-icon">
+                                        🌐
+                                    </span>
+
+                                    <strong>
+                                        Affiliate
+                                    </strong>
+
+                                    <span>
+                                        Earn from ad placements
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         DISPLAY NAME
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label for="registerName">
+                            Full name or business name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="registerName"
+                            name="displayName"
+                            placeholder="Enter your name or business name"
+                            autocomplete="name"
+                            minlength="2"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         EMAIL
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label for="registerEmail">
+                            Email address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         PASSWORD
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label for="registerPassword">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                name="password"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="registerPasswordToggle"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         CONFIRM PASSWORD
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label for="confirmPassword">
+                            Confirm password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Repeat your password"
+                                autocomplete="new-password"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="confirmPasswordToggle"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         TERMS
+                    ================================================== -->
+
+                    <label class="auth-checkbox">
+
+                        <input
+                            type="checkbox"
+                            id="acceptTerms"
+                            required
+                        >
+
+                        <span>
+                            I agree to the
+                            <a
+                                href="terms.html"
+                                class="auth-link"
+                            >
+                                Terms of Service
+                            </a>
+                            and
+                            <a
+                                href="privacy.html"
+                                class="auth-link"
+                            >
+                                Privacy Policy
+                            </a>.
+                        </span>
+
+                    </label>
+
+
+                    <!-- ==================================================
+                         SUBMIT
+                    ================================================== -->
+
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                        id="registerSubmit"
+                    >
+                        Create account
+                    </button>
+
+
+                    <p class="auth-bottom-text">
+
+                        Already registered?
+
+                        <a href="./login.html">
+                            Login instead
+                        </a>
+
+                    </p>
+
+                </form>
+
+            </section>
+
+        </main>
+
+
+        <!-- ==================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="auth-footer">
+
+            © 2026 Zongo. All rights reserved.
+
+        </footer>
+
+    </div>
+
+
+    <!-- ======================================================
+         REGISTER SCRIPT
+    ====================================================== -->
+
+    <script type="module">
+
+        import {
+            registerZongoUser
+        } from "./auth-actions.js";
+
+        import {
+            getAuthErrorMessage
+        } from "./auth.js";
+
+
+        const registerForm =
+            document.getElementById(
+                "registerForm"
+            );
+
+        const registerName =
+            document.getElementById(
+                "registerName"
+            );
+
+        const registerEmail =
+            document.getElementById(
+                "registerEmail"
+            );
+
+        const registerPassword =
+            document.getElementById(
+                "registerPassword"
+            );
+
+        const confirmPassword =
+            document.getElementById(
+                "confirmPassword"
+            );
+
+        const registerSubmit =
+            document.getElementById(
+                "registerSubmit"
+            );
+
+        const authMessage =
+            document.getElementById(
+                "authMessage"
+            );
+
+        const registerPasswordToggle =
+            document.getElementById(
+                "registerPasswordToggle"
+            );
+
+        const confirmPasswordToggle =
+            document.getElementById(
+                "confirmPasswordToggle"
+            );
+
+
+        /* ==================================================
+           SHOW MESSAGE
+        ================================================== */
+
+        function showAuthMessage(
+            message,
+            type = "error"
+        ) {
+
+            authMessage.textContent =
+                message;
+
+            authMessage.className =
+                `auth-message show ${type}`;
+
+        }
+
+
+        /* ==================================================
+           TOGGLE PASSWORD
+        ================================================== */
+
+        function setupPasswordToggle(
+            input,
+            button
+        ) {
+
+            button.addEventListener(
+                "click",
+                () => {
+
+                    const isPassword =
+                        input.type === "password";
+
+
+                    input.type =
+                        isPassword
+                            ? "text"
+                            : "password";
+
+
+                    button.textContent =
+                        isPassword
+                            ? "Hide"
+                            : "Show";
+
+                }
+            );
+
+        }
+
+
+        setupPasswordToggle(
+            registerPassword,
+            registerPasswordToggle
+        );
+
+
+        setupPasswordToggle(
+            confirmPassword,
+            confirmPasswordToggle
+        );
+
+
+        /* ==================================================
+           REGISTER
+        ================================================== */
+
+        registerForm.addEventListener(
+            "submit",
+            async (event) => {
+
+                event.preventDefault();
+
+
+                const displayName =
+                    registerName.value.trim();
+
+                const email =
+                    registerEmail.value.trim();
+
+                const password =
+                    registerPassword.value;
+
+                const repeatedPassword =
+                    confirmPassword.value;
+
+
+                const selectedRole =
+                    document.querySelector(
+                        'input[name="role"]:checked'
+                    );
+
+
+                if (!selectedRole) {
+
+                    showAuthMessage(
+                        "Please select an account type."
+                    );
+
+                    return;
+
+                }
+
+
+                if (password !== repeatedPassword) {
+
+                    showAuthMessage(
+                        "The passwords do not match."
+                    );
+
+                    return;
+
+                }
+
+
+                if (password.length < 6) {
+
+                    showAuthMessage(
+                        "Password must contain at least 6 characters."
+                    );
+
+                    return;
+
+                }
+
+
+                registerSubmit.disabled =
+                    true;
+
+                registerSubmit.textContent =
+                    "Creating account...";
+
+
+                try {
+
+                    await registerZongoUser({
+
+                        displayName,
+
+                        email,
+
+                        password,
+
+                        role:
+                            selectedRole.value
+
+                    });
+
+
+                    showAuthMessage(
+
+                        "Account created. Please check your email to verify your account.",
+
+                        "success"
+
+                    );
+
+
+                    registerForm.reset();
+
+
+                    setTimeout(
+                        () => {
+
+                            window.location.href =
+                                "verify-email.html";
+
+                        },
+                        2500
+                    );
+
+
+                } catch (error) {
+
+                    console.error(
+                        "Registration error:",
+                        error
+                    );
+
+
+                    showAuthMessage(
+                        getAuthErrorMessage(
+                            error
+                        )
+                    );
+
+
+                    registerSubmit.disabled =
+                        false;
+
+                    registerSubmit.textContent =
+                        "Create account";
+
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>

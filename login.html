@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Login | Zongo</title>
+
+    <meta
+        name="description"
+        content="Login to your Zongo advertiser or publisher account."
+    >
+
+    <link
+        rel="stylesheet"
+        href="auth.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="auth-page">
+
+
+        <!-- ==================================================
+             HEADER
+        ================================================== -->
+
+        <header class="auth-header">
+
+            <a
+                href="index.html"
+                class="auth-logo"
+            >
+                Zongo
+            </a>
+
+            <div class="auth-header-text">
+
+                Don't have an account?
+
+                <a
+                    href="register.html"
+                    class="auth-header-link"
+                >
+                    Create account
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================================
+             MAIN
+        ================================================== -->
+
+        <main class="auth-main">
+
+
+            <!-- ==================================================
+                 INTRODUCTION
+            ================================================== -->
+
+            <section class="auth-intro">
+
+                <span class="auth-intro-badge">
+                    Welcome to Zongo
+                </span>
+
+                <h1>
+                    Your marketplace,
+all in one place.
+                </h1>
+
+                <p>
+                    Sign in to shop, manage your store, track orders and access your affiliate dashboard.
+                </p>
+
+
+                <div class="auth-benefits">
+
+                    <div class="auth-benefit">
+
+                        <div class="auth-benefit-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Manage everything in one place
+                            </strong>
+
+                            <span>
+                                Track campaigns, placements, payments,
+                                and performance from your dashboard.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-benefit">
+
+                        <div class="auth-benefit-icon">
+                            ↗
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Connect with the right audience
+                            </strong>
+
+                            <span>
+                                Reach relevant users through publishers
+                                and advertising opportunities.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="auth-benefit">
+
+                        <div class="auth-benefit-icon">
+                            🔒
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Secure account access
+                            </strong>
+
+                            <span>
+                                Your account uses Firebase Authentication
+                                and email verification.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================================
+                 LOGIN CARD
+            ================================================== -->
+
+            <section class="auth-card">
+
+                <div class="auth-card-heading">
+
+                    <h2>
+                        Welcome back to Zongo
+                    </h2>
+
+                    <p>
+                        Sign in securely to continue to your marketplace account.
+                    </p>
+
+                </div>
+
+
+                <div
+                    id="authMessage"
+                    class="auth-message"
+                    role="alert"
+                ></div>
+
+
+                <form
+                    id="loginForm"
+                    class="auth-form"
+                >
+
+
+                    <!-- ==================================================
+                         EMAIL
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label for="loginEmail">
+                            Email address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         PASSWORD
+                    ================================================== -->
+
+                    <div class="auth-field">
+
+                        <label for="loginPassword">
+                            Password
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="loginPasswordToggle"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         OPTIONS
+                    ================================================== -->
+
+                    <div class="auth-form-options">
+
+                        <label class="auth-checkbox">
+
+                            <input
+                                type="checkbox"
+                                id="rememberLogin"
+                            >
+
+                            Remember me
+
+                        </label>
+
+                        <a
+                            href="forgot-password.html"
+                            class="auth-link"
+                        >
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         SUBMIT
+                    ================================================== -->
+
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                        id="loginSubmit"
+                    >
+                        Login to account
+                    </button>
+
+
+                    <div class="auth-divider">
+                        OR
+                    </div>
+
+
+                    <p class="auth-bottom-text">
+
+                        Don't have an account?
+
+                        <a href="register.html">
+                            Register now
+                        </a>
+
+                    </p>
+
+                </form>
+
+            </section>
+
+        </main>
+
+
+        <!-- ==================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="auth-footer">
+
+            © 2026 Zongo. All rights reserved.
+
+        </footer>
+
+    </div>
+
+
+    <!-- ======================================================
+         LOGIN SCRIPT
+    ====================================================== -->
+
+    <script type="module">
+
+        import {
+    loginZongoUser
+} from "./auth-actions.js";
+
+import {
+    getAuthErrorMessage
+} from "./auth.js";
+
+import {
+    redirectToRoleDashboard
+} from "./role-auth.js";
+
+        const loginForm =
+            document.getElementById(
+                "loginForm"
+            );
+
+        const loginEmail =
+            document.getElementById(
+                "loginEmail"
+            );
+
+        const loginPassword =
+            document.getElementById(
+                "loginPassword"
+            );
+
+        const loginSubmit =
+            document.getElementById(
+                "loginSubmit"
+            );
+
+        const authMessage =
+            document.getElementById(
+                "authMessage"
+            );
+
+        const passwordToggle =
+            document.getElementById(
+                "loginPasswordToggle"
+            );
+
+
+        /* ==================================================
+           SHOW MESSAGE
+        ================================================== */
+
+        function showAuthMessage(
+            message,
+            type = "error"
+        ) {
+
+            authMessage.textContent =
+                message;
+
+            authMessage.className =
+                `auth-message show ${type}`;
+
+        }
+
+
+        /* ==================================================
+           PASSWORD VISIBILITY
+        ================================================== */
+
+        passwordToggle.addEventListener(
+            "click",
+            () => {
+
+                const isPassword =
+                    loginPassword.type === "password";
+
+
+                loginPassword.type =
+                    isPassword
+                        ? "text"
+                        : "password";
+
+
+                passwordToggle.textContent =
+                    isPassword
+                        ? "Hide"
+                        : "Show";
+
+            }
+        );
+
+
+        /* ==================================================
+           LOGIN
+        ================================================== */
+
+        loginForm.addEventListener(
+            "submit",
+            async (event) => {
+
+                event.preventDefault();
+
+
+                const email =
+                    loginEmail.value.trim();
+
+                const password =
+                    loginPassword.value;
+
+
+                if (!email || !password) {
+
+                    showAuthMessage(
+                        "Please enter your email and password."
+                    );
+
+                    return;
+
+                }
+
+
+                loginSubmit.disabled =
+                    true;
+
+                loginSubmit.textContent =
+                    "Logging in...";
+
+
+                try {
+
+                    const user =
+                        await loginZongoUser(
+                            email,
+                            password
+                        );
+
+
+                    if (!user.emailVerified) {
+
+                        showAuthMessage(
+
+                            "Please verify your email before accessing your dashboard.",
+
+                            "error"
+
+                        );
+
+
+                        loginSubmit.disabled =
+                            false;
+
+                        loginSubmit.textContent =
+                            "Login to account";
+
+                        return;
+
+                    }
+
+
+                    showAuthMessage(
+    "Login successful. Redirecting...",
+    "success"
+);
+
+await redirectToRoleDashboard();
+
+
+                } catch (error) {
+
+                    console.error(
+                        "Login error:",
+                        error
+                    );
+
+
+                    showAuthMessage(
+                        getAuthErrorMessage(
+                            error
+                        )
+                    );
+
+
+                    loginSubmit.disabled =
+                        false;
+
+                    loginSubmit.textContent =
+                        "Login to account";
+
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
+

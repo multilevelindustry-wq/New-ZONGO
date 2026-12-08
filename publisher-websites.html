@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>My Websites | Publisher | Zongo</title>
+
+    <meta
+        name="description"
+        content="Manage your websites and advertising publishing properties on Zongo."
+    >
+
+    <link
+        rel="stylesheet"
+        href="publisher-websites.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <div
+        class="dashboard-app"
+        id="dashboardApp"
+    >
+
+
+        <!-- ==================================================
+             MOBILE OVERLAY
+        ================================================== -->
+
+        <div
+            class="sidebar-overlay"
+            id="sidebarOverlay"
+        ></div>
+
+
+        <!-- ==================================================
+             SIDEBAR
+        ================================================== -->
+
+        <aside
+            class="dashboard-sidebar"
+            id="dashboardSidebar"
+        >
+
+
+            <div class="sidebar-top">
+
+
+                <a
+                    href="publisher-dashboard.html"
+                    class="dashboard-logo"
+                >
+
+                    <span class="logo-mark">
+                        A
+                    </span>
+
+                    <span class="logo-text">
+                        Zongo
+                    </span>
+
+                </a>
+
+
+                <button
+                    type="button"
+                    class="sidebar-close-button"
+                    id="sidebarCloseButton"
+                    aria-label="Close navigation"
+                >
+                    ×
+                </button>
+
+
+            </div>
+
+
+            <!-- ==================================================
+                 PUBLISHER PROFILE
+            ================================================== -->
+
+            <div class="sidebar-profile">
+
+
+                <div
+                    class="profile-avatar"
+                    id="sidebarProfileAvatar"
+                >
+                    P
+                </div>
+
+
+                <div class="sidebar-profile-details">
+
+                    <strong id="sidebarProfileName">
+                        Publisher
+                    </strong>
+
+                    <span>
+                        Publisher account
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ==================================================
+                 NAVIGATION
+            ================================================== -->
+
+            <nav class="dashboard-navigation">
+
+
+                <div class="navigation-section">
+
+                    <span class="navigation-title">
+                        Overview
+                    </span>
+
+
+                    <a
+                        href="publisher-dashboard.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ▦
+                        </span>
+
+                        <span>
+                            Dashboard
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="navigation-section">
+
+                    <span class="navigation-title">
+                        Publishing
+                    </span>
+
+
+                    <a
+                        href="publisher-websites.html"
+                        class="navigation-link active"
+                    >
+
+                        <span class="navigation-icon">
+                            ◉
+                        </span>
+
+                        <span>
+                            My Websites
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-add-website.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ＋
+                        </span>
+
+                        <span>
+                            Add Website
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-placements.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ◫
+                        </span>
+
+                        <span>
+                            Ad Placements
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-ad-code.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            &lt;/&gt;
+                        </span>
+
+                        <span>
+                            Ad Code
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="navigation-section">
+
+                    <span class="navigation-title">
+                        Finance
+                    </span>
+
+
+                    <a
+                        href="publisher-earnings.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ◈
+                        </span>
+
+                        <span>
+                            Earnings
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-withdrawals.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ⇩
+                        </span>
+
+                        <span>
+                            Withdrawals
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-transactions.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ≡
+                        </span>
+
+                        <span>
+                            Transactions
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="navigation-section">
+
+                    <span class="navigation-title">
+                        Account
+                    </span>
+
+
+                    <a
+                        href="publisher-profile.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ○
+                        </span>
+
+                        <span>
+                            Profile
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-settings.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ⚙
+                        </span>
+
+                        <span>
+                            Settings
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="publisher-support.html"
+                        class="navigation-link"
+                    >
+
+                        <span class="navigation-icon">
+                            ?
+                        </span>
+
+                        <span>
+                            Support
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+            </nav>
+
+
+            <!-- ==================================================
+                 SIDEBAR FOOTER
+            ================================================== -->
+
+            <div class="sidebar-footer">
+
+                <button
+                    type="button"
+                    class="logout-button"
+                    id="logoutButton"
+                >
+
+                    <span class="navigation-icon">
+                        ⇥
+                    </span>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+
+        </aside>
+
+
+        <!-- ==================================================
+             MAIN AREA
+        ================================================== -->
+
+        <div class="dashboard-main-wrapper">
+
+
+            <!-- ==================================================
+                 HEADER
+            ================================================== -->
+
+            <header class="dashboard-header">
+
+
+                <div class="header-left">
+
+
+                    <button
+                        type="button"
+                        class="mobile-menu-button"
+                        id="mobileMenuButton"
+                        aria-label="Open navigation"
+                    >
+                        ☰
+                    </button>
+
+
+                    <div class="header-page-info">
+
+                        <span>
+                            Publishing
+                        </span>
+
+                        <h1>
+                            My Websites
+                        </h1>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="header-right">
+
+
+                    <button
+                        type="button"
+                        class="notification-button"
+                        id="notificationButton"
+                        aria-label="Notifications"
+                    >
+
+                        <span>
+                            ♢
+                        </span>
+
+                        <small id="notificationCount">
+                            0
+                        </small>
+
+                    </button>
+
+
+                    <div class="header-profile">
+
+
+                        <div
+                            class="header-profile-avatar"
+                            id="headerProfileAvatar"
+                        >
+                            P
+                        </div>
+
+
+                        <div class="header-profile-details">
+
+                            <strong id="headerProfileName">
+                                Publisher
+                            </strong>
+
+                            <span>
+                                Publisher
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </header>
+
+
+            <!-- ==================================================
+                 PAGE CONTENT
+            ================================================== -->
+
+            <main class="dashboard-content">
+
+
+                <!-- ==================================================
+                     PAGE INTRO
+                ================================================== -->
+
+                <section class="page-intro">
+
+
+                    <div class="page-intro-content">
+
+                        <span class="page-label">
+                            Publishing properties
+                        </span>
+
+                        <h2>
+                            My Websites
+                        </h2>
+
+                        <p>
+                            Add, manage and monitor the websites
+                            where you publish Zongo advertisements.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="publisher-add-website.html"
+                        class="primary-button"
+                    >
+
+                        <span>
+                            ＋
+                        </span>
+
+                        Add Website
+
+                    </a>
+
+
+                </section>
+
+
+                <!-- ==================================================
+                     WEBSITE SUMMARY
+                ================================================== -->
+
+                <section class="website-summary-grid">
+
+
+                    <div class="summary-card">
+
+                        <div class="summary-card-icon">
+                            ◉
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Total Websites
+                            </span>
+
+                            <strong id="totalWebsites">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="summary-card">
+
+                        <div class="summary-card-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Approved
+                            </span>
+
+                            <strong id="approvedWebsites">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="summary-card">
+
+                        <div class="summary-card-icon">
+                            ◷
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Pending
+                            </span>
+
+                            <strong id="pendingWebsites">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="summary-card">
+
+                        <div class="summary-card-icon">
+                            ◫
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Active Placements
+                            </span>
+
+                            <strong id="totalPlacements">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                </section>
+
+
+                <!-- ==================================================
+                     WEBSITE TOOLBAR
+                ================================================== -->
+
+                <section class="website-toolbar">
+
+
+                    <div class="toolbar-heading">
+
+                        <h3>
+                            Your websites
+                        </h3>
+
+                        <p>
+                            Websites registered under your publisher account.
+                        </p>
+
+                    </div>
+
+
+                    <div class="toolbar-actions">
+
+
+                        <div class="search-wrapper">
+
+                            <span class="search-icon">
+                                ⌕
+                            </span>
+
+                            <input
+                                type="search"
+                                id="websiteSearch"
+                                placeholder="Search websites..."
+                                autocomplete="off"
+                            >
+
+                        </div>
+
+
+                        <select
+                            id="websiteStatusFilter"
+                            class="status-filter"
+                        >
+
+                            <option value="all">
+                                All statuses
+                            </option>
+
+                            <option value="approved">
+                                Approved
+                            </option>
+
+                            <option value="pending">
+                                Pending
+                            </option>
+
+                            <option value="rejected">
+                                Rejected
+                            </option>
+
+                            <option value="suspended">
+                                Suspended
+                            </option>
+
+                        </select>
+
+
+                    </div>
+
+
+                </section>
+
+
+                <!-- ==================================================
+                     LOADING STATE
+                ================================================== -->
+
+                <section
+                    class="website-list-container"
+                    id="websiteListContainer"
+                >
+
+
+                    <div
+                        class="website-loading"
+                        id="websiteLoading"
+                    >
+
+                        <div class="loading-spinner"></div>
+
+                        <strong>
+                            Loading your websites...
+                        </strong>
+
+                        <span>
+                            Please wait while we load your publishing properties.
+                        </span>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         WEBSITE LIST
+                    ================================================== -->
+
+                    <div
+                        class="website-list"
+                        id="websiteList"
+                        hidden
+                    >
+                    </div>
+
+
+                    <!-- ==================================================
+                         EMPTY STATE
+                    ================================================== -->
+
+                    <div
+                        class="website-empty-state"
+                        id="websiteEmptyState"
+                        hidden
+                    >
+
+                        <div class="empty-state-icon">
+                            ◉
+                        </div>
+
+                        <h3>
+                            No websites yet
+                        </h3>
+
+                        <p>
+                            You haven't added a publishing website yet.
+                            Add your first website to start displaying
+                            Zongo advertisements.
+                        </p>
+
+                        <a
+                            href="publisher-add-website.html"
+                            class="primary-button"
+                        >
+
+                            <span>
+                                ＋
+                            </span>
+
+                            Add Your First Website
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         ERROR STATE
+                    ================================================== -->
+
+                    <div
+                        class="website-error-state"
+                        id="websiteErrorState"
+                        hidden
+                    >
+
+                        <div class="error-state-icon">
+                            !
+                        </div>
+
+                        <h3>
+                            Unable to load websites
+                        </h3>
+
+                        <p id="websiteErrorMessage">
+                            Something went wrong while loading your websites.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="secondary-button"
+                            id="retryWebsiteButton"
+                        >
+                            Try Again
+                        </button>
+
+                    </div>
+
+
+                </section>
+
+
+            </main>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!-- ======================================================
+         PAGE SCRIPT
+    ================================================================= -->
+
+    <script type="module">
+
+        import {
+            initializePublisherWebsites
+        } from "./publisher-websites.js";
+
+
+        initializePublisherWebsites();
+
+    </script>
+
+
+</body>
+
+</html>
+    
+    

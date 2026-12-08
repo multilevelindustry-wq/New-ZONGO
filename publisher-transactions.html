@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <title>
+        Publisher Transactions | Zongo
+    </title>
+
+    <meta
+        name="description"
+        content="View your Zongo publisher transactions, earnings, withdrawals, and payment history."
+    >
+
+    <link
+        rel="stylesheet"
+        href="./publisher-transactions.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- ==================================================
+         DASHBOARD APP
+    =================================================== -->
+
+    <div
+        class="dashboard-app"
+        id="dashboardApp"
+    >
+
+
+        <!-- ==================================================
+             SIDEBAR OVERLAY
+        =================================================== -->
+
+        <div
+            class="sidebar-overlay"
+            id="sidebarOverlay"
+        ></div>
+
+
+        <!-- ==================================================
+             SIDEBAR
+        =================================================== -->
+
+        <aside
+            class="dashboard-sidebar"
+            id="dashboardSidebar"
+        >
+
+
+            <!-- ==================================================
+                 SIDEBAR HEADER
+            =================================================== -->
+
+            <div class="sidebar-header">
+
+                <a
+                    href="publisher-dashboard.html"
+                    class="sidebar-logo"
+                >
+
+                    <span class="logo-mark">
+                        A
+                    </span>
+
+                    <span class="logo-text">
+                        Zongo
+                    </span>
+
+                </a>
+
+
+                <button
+                    type="button"
+                    class="sidebar-close-button"
+                    id="sidebarCloseButton"
+                    aria-label="Close navigation"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- ==================================================
+                 SIDEBAR PROFILE
+            =================================================== -->
+
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar-wrapper">
+
+                    <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    
+                </div>
+
+                </div>
+
+
+                <div class="profile-information">
+
+                    <strong
+                        class="sidebar-profile-name"
+                        id="sidebarProfileName"
+                    >
+                        Publisher
+                    </strong>
+
+                    <span>
+                        Publisher Account
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 NAVIGATION
+            =================================================== -->
+
+            <nav class="sidebar-navigation">
+
+                <a
+                    href="publisher-dashboard.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ⌂
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-websites.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ◫
+                    </span>
+
+                    <span>
+                        My Websites
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-add-website.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ＋
+                    </span>
+
+                    <span>
+                        Add Website
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-placements.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ▦
+                    </span>
+
+                    <span>
+                        Ad Placements
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-ad-code.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        &lt;/&gt;
+                    </span>
+
+                    <span>
+                        Ad Code
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-earnings.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        $
+                    </span>
+
+                    <span>
+                        Earnings
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-withdrawals.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ⇩
+                    </span>
+
+                    <span>
+                        Withdrawals
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-transactions.html"
+                    class="navigation-item active"
+                >
+
+                    <span class="navigation-icon">
+                        ↔
+                    </span>
+
+                    <span>
+                        Transactions
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-profile.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ◉
+                    </span>
+
+                    <span>
+                        Profile
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-settings.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ⚙
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="publisher-support.html"
+                    class="navigation-item"
+                >
+
+                    <span class="navigation-icon">
+                        ?
+                    </span>
+
+                    <span>
+                        Support
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+            <!-- ==================================================
+                 SIDEBAR FOOTER
+            =================================================== -->
+
+            <div class="sidebar-footer">
+
+                <button
+                    type="button"
+                    class="logout-button"
+                    id="logoutButton"
+                >
+
+                    <span class="navigation-icon">
+                        ⇥
+                    </span>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ==================================================
+             MAIN CONTENT
+        =================================================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- ==================================================
+                 HEADER
+            =================================================== -->
+
+            <header class="dashboard-header">
+
+                <div class="header-left">
+
+                    <button
+                        type="button"
+                        class="mobile-menu-button"
+                        id="mobileMenuButton"
+                        aria-label="Open navigation"
+                    >
+                        ☰
+                    </button>
+
+
+                    <h1 class="header-page-title">
+                        Transactions
+                    </h1>
+
+                </div>
+
+
+                <div class="header-right">
+
+                    <button
+                        type="button"
+                        class="notification-button"
+                        id="notificationButton"
+                        aria-label="Notifications"
+                    >
+
+                        <span class="notification-icon">
+                            ♢
+                        </span>
+
+                        <span
+                            class="notification-count hidden"
+                            id="notificationCount"
+                        >
+                            0
+                        </span>
+
+                    </button>
+
+
+                    <div class="header-profile">
+
+                        <img
+                            src="./images/default-avatar.png"
+                            alt="Publisher profile"
+                            class="header-profile-avatar"
+                            id="headerProfileAvatar"
+                        >
+
+                        <span
+                            id="headerProfileName"
+                        >
+                            Publisher
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ==================================================
+                 PAGE CONTENT
+            =================================================== -->
+
+            <div class="page-content">
+
+
+                <!-- ==================================================
+                     PAGE INTRO
+                =================================================== -->
+
+                <section class="page-intro">
+
+                    <div>
+
+                        <p class="page-eyebrow">
+                            Financial activity
+                        </p>
+
+                        <h2>
+                            Your Transactions
+                        </h2>
+
+                        <p>
+                            Review your earnings, withdrawals, and other account transactions.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ==================================================
+                     SUMMARY CARDS
+                =================================================== -->
+
+                <section class="transactions-summary-grid">
+
+
+                    <!-- ==================================================
+                         TOTAL TRANSACTIONS
+                    =================================================== -->
+
+                    <article class="transaction-summary-card">
+
+                        <div class="summary-card-top">
+
+                            <span class="summary-card-label">
+                                Total Transactions
+                            </span>
+
+                            <span class="summary-card-icon">
+                                ↔
+                            </span>
+
+                        </div>
+
+                        <strong
+                            class="summary-card-value"
+                            id="totalTransactions"
+                        >
+                            0
+                        </strong>
+
+                        <p
+                            class="summary-card-description"
+                            id="totalTransactionsDescription"
+                        >
+                            All recorded transactions
+                        </p>
+
+                    </article>
+
+
+                    <!-- ==================================================
+                         TOTAL CREDITS
+                    =================================================== -->
+
+                    <article class="transaction-summary-card credits-card">
+
+                        <div class="summary-card-top">
+
+                            <span class="summary-card-label">
+                                Total Credits
+                            </span>
+
+                            <span class="summary-card-icon">
+                                +
+                            </span>
+
+                        </div>
+
+                        <strong
+                            class="summary-card-value"
+                            id="totalCredits"
+                        >
+                            $0.00
+                        </strong>
+
+                        <p
+                            class="summary-card-description"
+                            id="totalCreditsDescription"
+                        >
+                            Earnings and other credits
+                        </p>
+
+                    </article>
+
+
+                    <!-- ==================================================
+                         TOTAL DEBITS
+                    =================================================== -->
+
+                    <article class="transaction-summary-card debits-card">
+
+                        <div class="summary-card-top">
+
+                            <span class="summary-card-label">
+                                Total Debits
+                            </span>
+
+                            <span class="summary-card-icon">
+                                −
+                            </span>
+
+                        </div>
+
+                        <strong
+                            class="summary-card-value"
+                            id="totalDebits"
+                        >
+                            $0.00
+                        </strong>
+
+                        <p
+                            class="summary-card-description"
+                            id="totalDebitsDescription"
+                        >
+                            Withdrawals and deductions
+                        </p>
+
+                    </article>
+
+
+                    <!-- ==================================================
+                         NET BALANCE
+                    =================================================== -->
+
+                    <article class="transaction-summary-card balance-card">
+
+                        <div class="summary-card-top">
+
+                            <span class="summary-card-label">
+                                Net Balance
+                            </span>
+
+                            <span class="summary-card-icon">
+                                $
+                            </span>
+
+                        </div>
+
+                        <strong
+                            class="summary-card-value"
+                            id="netTransactionBalance"
+                        >
+                            $0.00
+                        </strong>
+
+                        <p
+                            class="summary-card-description"
+                            id="netTransactionBalanceDescription"
+                        >
+                            Total credits minus debits
+                        </p>
+
+                    </article>
+
+                </section>
+
+
+                <!-- ==================================================
+                     TRANSACTIONS CARD
+                =================================================== -->
+
+                <section class="dashboard-card transactions-card">
+
+
+                    <!-- ==================================================
+                         CARD HEADER
+                    =================================================== -->
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <p class="card-eyebrow">
+                                Account history
+                            </p>
+
+                            <h3>
+                                Transaction History
+                            </h3>
+
+                            <p>
+                                View the activity recorded on your publisher account.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         FILTERS
+                    =================================================== -->
+
+                    <div class="transactions-filters">
+
+
+                        <div class="filter-group">
+
+                            <label
+                                for="transactionType"
+                            >
+                                Transaction Type
+                            </label>
+
+                            <select
+                                id="transactionType"
+                                name="transactionType"
+                            >
+
+                                <option value="all">
+                                    All Types
+                                </option>
+
+                                <option value="earning">
+                                    Earnings
+                                </option>
+
+                                <option value="withdrawal">
+                                    Withdrawals
+                                </option>
+
+                                <option value="adjustment">
+                                    Adjustments
+                                </option>
+
+                                <option value="refund">
+                                    Refunds
+                                </option>
+
+                                <option value="fee">
+                                    Fees
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="filter-group">
+
+                            <label
+                                for="transactionStatus"
+                            >
+                                Status
+                            </label>
+
+                                                   <select
+                                id="transactionStatus"
+                                name="transactionStatus"
+                            >
+
+                                <option value="all">
+                                    All Statuses
+                                </option>
+
+                                <option value="completed">
+                                    Completed
+                                </option>
+
+                                <option value="pending">
+                                    Pending
+                                </option>
+
+                                <option value="processing">
+                                    Processing
+                                </option>
+
+                                <option value="failed">
+                                    Failed
+                                </option>
+
+                                <option value="cancelled">
+                                    Cancelled
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="filter-group">
+
+                            <label
+                                for="transactionPeriod"
+                            >
+                                Period
+                            </label>
+
+                            <select
+                                id="transactionPeriod"
+                                name="transactionPeriod"
+                            >
+
+                                <option value="all">
+                                    All Time
+                                </option>
+
+                                <option value="7">
+                                    Last 7 Days
+                                </option>
+
+                                <option value="30">
+                                    Last 30 Days
+                                </option>
+
+                                <option value="90">
+                                    Last 90 Days
+                                </option>
+
+                                <option value="365">
+                                    Last Year
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="clear-filters-button"
+                            id="clearTransactionFilters"
+                        >
+                            Clear Filters
+                        </button>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         TRANSACTION MESSAGE
+                    =================================================== -->
+
+                    <div
+                        class="transactions-message"
+                        id="transactionsMessage"
+                        role="status"
+                        aria-live="polite"
+                    ></div>
+
+
+                    <!-- ==================================================
+                         DESKTOP TABLE
+                    =================================================== -->
+
+                    <div
+                        class="transactions-table-container"
+                        id="transactionsTableContainer"
+                    >
+
+                        <table class="transactions-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>
+                                        Transaction
+                                    </th>
+
+                                    <th>
+                                        Type
+                                    </th>
+
+                                    <th>
+                                        Date
+                                    </th>
+
+                                    <th>
+                                        Status
+                                    </th>
+
+                                    <th>
+                                        Amount
+                                    </th>
+
+                                    <th>
+                                        Balance
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody
+                                id="transactionsTableBody"
+                            >
+
+                                <tr
+                                    class="transactions-loading-row"
+                                    id="transactionsLoadingRow"
+                                >
+
+                                    <td
+                                        colspan="6"
+                                    >
+
+                                        <div class="table-loading">
+
+                                            <span class="loading-spinner"></span>
+
+                                            <span>
+                                                Loading transactions...
+                                            </span>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         MOBILE TRANSACTIONS
+                    =================================================== -->
+
+                    <div
+                        class="transactions-mobile-list"
+                        id="transactionsMobileList"
+                    ></div>
+
+
+                    <!-- ==================================================
+                         EMPTY STATE
+                    =================================================== -->
+
+                    <div
+                        class="transactions-empty-state"
+                        id="transactionsEmptyState"
+                        hidden
+                    >
+
+                        <div class="empty-state-icon">
+                            ↔
+                        </div>
+
+                        <h3>
+                            No transactions found
+                        </h3>
+
+                        <p>
+                            Your transaction history will appear here when activity is recorded.
+                        </p>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         PAGINATION
+                    =================================================== -->
+
+                    <div
+                        class="transactions-pagination"
+                        id="transactionsPagination"
+                        hidden
+                    >
+
+                        <button
+                            type="button"
+                            class="pagination-button"
+                            id="previousTransactionsButton"
+                            disabled
+                        >
+                            Previous
+                        </button>
+
+                        <span
+                            class="pagination-label"
+                            id="transactionsPaginationLabel"
+                        >
+                            Page 1
+                        </span>
+
+                        <button
+                            type="button"
+                            class="pagination-button"
+                            id="nextTransactionsButton"
+                            disabled
+                        >
+                            Next
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ==================================================
+                     INFORMATION GRID
+                =================================================== -->
+
+                <section class="transactions-information-grid">
+
+
+                    <article class="information-card">
+
+                        <div class="information-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Earnings
+                            </h3>
+
+                            <p>
+                                Earnings are added to your account when advertising activity is approved and recorded.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="information-card">
+
+                        <div class="information-icon">
+                            ⇩
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Withdrawals
+                            </h3>
+
+                            <p>
+                                Withdrawal transactions appear when your request is processed or completed.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="information-card">
+
+                        <div class="information-icon">
+                            !
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Transaction status
+                            </h3>
+
+                            <p>
+                                Pending and processing transactions may change after administrative review.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- ==================================================
+                     PAGE NOTE
+                =================================================== -->
+
+                <p class="page-note">
+                    Transaction records are provided for account reference. Contact support if you notice an incorrect transaction.
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- ==================================================
+         JAVASCRIPT
+    =================================================== -->
+
+    <script
+        type="module"
+        src="./publisher-transactions.js"
+    ></script>
+
+</body>
+
+</html>
+

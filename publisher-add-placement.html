@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#2563eb"
+    >
+
+    <meta
+        name="description"
+        content="Create a new advertising placement for your Zongo website."
+    >
+
+    <title>Add Ad Placement | Zongo Publisher</title>
+
+    <link
+        rel="stylesheet"
+        href="publisher-add-placement.css"
+    >
+
+</head>
+
+<body>
+
+<div
+    id="dashboardApp"
+    class="dashboard-app"
+>
+
+
+    <!-- =====================================================
+         MOBILE SIDEBAR OVERLAY
+    ====================================================== -->
+
+    <div
+        id="sidebarOverlay"
+        class="sidebar-overlay"
+    ></div>
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside
+        id="dashboardSidebar"
+        class="dashboard-sidebar"
+    >
+
+        <div class="sidebar-header">
+
+            <a
+                href="publisher-dashboard.html"
+                class="sidebar-logo"
+            >
+
+                <span class="logo-mark">
+                    A
+                </span>
+
+                <span class="logo-text">
+                    Zongo
+                </span>
+
+            </a>
+
+
+            <button
+                id="sidebarCloseButton"
+                class="sidebar-close-button"
+                type="button"
+                aria-label="Close menu"
+            >
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- =================================================
+             PROFILE
+        ================================================== -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar-wrapper">
+
+                <div
+                    id="sidebarProfileAvatar"
+                    class="profile-avatar"
+                >
+                    P
+                </div>
+
+            </div>
+
+
+            <div class="profile-information">
+
+                <strong id="sidebarProfileName">
+                    Publisher
+                </strong>
+
+                <span>
+                    Publisher Account
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             NAVIGATION
+        ================================================== -->
+
+        <nav class="sidebar-navigation">
+
+            <a
+                href="publisher-dashboard.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-websites.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◫
+                </span>
+
+                <span>
+                    My Websites
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-add-website.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ＋
+                </span>
+
+                <span>
+                    Add Website
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-placements.html"
+                class="navigation-item active"
+            >
+
+                <span class="navigation-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Ad Placements
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-ad-code.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Ad Code
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-earnings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ₦
+                </span>
+
+                <span>
+                    Earnings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-withdrawals.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⇩
+                </span>
+
+                <span>
+                    Withdrawals
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-transactions.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ↔
+                </span>
+
+                <span>
+                    Transactions
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-profile.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ◉
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-settings.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="publisher-support.html"
+                class="navigation-item"
+            >
+
+                <span class="navigation-icon">
+                    ?
+                </span>
+
+                <span>
+                    Support
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- =================================================
+             LOGOUT
+        ================================================== -->
+
+        <div class="sidebar-footer">
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button"
+            >
+
+                <span class="navigation-icon">
+                    ⇥
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- =================================================
+             HEADER
+        ================================================== -->
+
+        <header class="dashboard-header">
+
+            <div class="header-left">
+
+                <button
+                    id="mobileMenuButton"
+                    class="mobile-menu-button"
+                    type="button"
+                    aria-label="Open menu"
+                >
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+
+                <div class="header-page-title">
+
+                    <span>
+                        Publisher
+                    </span>
+
+                    <h1>
+                        Add Ad Placement
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <button
+                    id="notificationButton"
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <span class="notification-icon">
+                        ♢
+                    </span>
+
+                    <span
+                        id="notificationCount"
+                        class="notification-count hidden"
+                    >
+                        0
+                    </span>
+
+                </button>
+
+
+                <div class="header-profile">
+
+                    <div
+                        id="headerProfileAvatar"
+                        class="header-profile-avatar"
+                    >
+                        P
+                    </div>
+
+                    <span id="headerProfileName">
+                        Publisher
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             PAGE CONTENT
+        ================================================== -->
+
+        <section class="page-content">
+
+
+            <!-- =================================================
+                 PAGE INTRO
+            ================================================== -->
+
+            <div class="page-intro">
+
+                <div>
+
+                    <span class="page-eyebrow">
+                        WEBSITE MONETIZATION
+                    </span>
+
+                    <h2>
+                        Create Ad Placement
+                    </h2>
+
+                    <p>
+                        Add a new advertising space to one of
+                        your approved websites.
+                    </p>
+
+                </div>
+
+
+                <a
+                    id="backToPlacementsButton"
+                    href="publisher-placements.html"
+                    class="secondary-action-button"
+                >
+
+                    <span>
+                        ←
+                    </span>
+
+                    Ad Placements
+
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 FORM LAYOUT
+            ================================================== -->
+
+            <div class="placement-form-layout">
+
+
+                <!-- =================================================
+                     MAIN FORM
+                ================================================== -->
+
+                <div class="placement-form-card">
+
+                    <div class="form-card-header">
+
+                        <div>
+
+                            <span class="form-section-label">
+                                PLACEMENT DETAILS
+                            </span>
+
+                            <h3>
+                                Create a new placement
+                            </h3>
+
+                            <p>
+                                Give your advertising space a clear
+                                name and choose where it appears.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =================================================
+                         FORM MESSAGE
+                    ================================================== -->
+
+                    <div
+                        id="formMessage"
+                        class="form-message hidden"
+                        role="alert"
+                    ></div>
+
+
+                    <!-- =================================================
+                         FORM
+                    ================================================== -->
+
+                    <form
+                        id="addPlacementForm"
+                        novalidate
+                    >
+
+
+                        <!-- =============================================
+                             WEBSITE
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="websiteSelect"
+                            >
+                                Website
+                                <span>*</span>
+                            </label>
+
+
+                            <select
+                                id="websiteSelect"
+                                name="websiteId"
+                                required
+                            >
+
+                                <option value="">
+                                    Loading approved websites...
+                                </option>
+
+                            </select>
+
+
+                            <small
+                                id="websiteHelp"
+                                class="field-help"
+                            >
+                                Select the approved website where
+                                this placement will appear.
+                            </small>
+
+
+                            <div
+                                id="websiteError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- =============================================
+                             PLACEMENT NAME
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="placementName"
+                            >
+                                Placement Name
+                                <span>*</span>
+                            </label>
+
+
+                            <input
+                                type="text"
+                                id="placementName"
+                                name="placementName"
+                                maxlength="80"
+                                placeholder="Example: Homepage Top Banner"
+                                autocomplete="off"
+                                required
+                            >
+
+
+                            <small
+                                id="placementNameHelp"
+                                class="field-help"
+                            >
+                                Use a name that helps you identify
+                                this advertising space later.
+                            </small>
+
+
+                            <div
+                                id="placementNameError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- =============================================
+                             LOCATION
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="placementLocation"
+                            >
+                                Placement Location
+                                <span>*</span>
+                            </label>
+
+
+                            <select
+                                id="placementLocation"
+                                name="location"
+                                required
+                            >
+
+                                <option value="">
+                                    Select placement location
+                                </option>
+
+                                <option value="header">
+                                    Header
+                                </option>
+
+                                <option value="top-content">
+                                    Top of Content
+                                </option>
+
+                                <option value="article">
+                                    Article / Blog Content
+                                </option>
+
+                                <option value="sidebar">
+                                    Sidebar
+                                </option>
+
+                                <option value="between-content">
+                                    Between Content
+                                </option>
+
+                                <option value="footer">
+                                    Footer
+                                </option>
+
+                                <option value="homepage">
+                                    Homepage
+                                </option>
+
+                                <option value="search-results">
+                                    Search Results
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+
+                            <small
+                                id="locationHelp"
+                                class="field-help"
+                            >
+                                Choose the main area where the
+                                advertising space will be displayed.
+                            </small>
+
+
+                            <div
+                                id="locationError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- =============================================
+                             PLACEMENT TYPE
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="placementType"
+                            >
+                                Placement Type
+                                <span>*</span>
+                            </label>
+
+
+                            <select
+                                id="placementType"
+                                name="type"
+                                required
+                            >
+
+                                <option value="">
+                                    Select placement type
+                                </option>
+
+                                <option value="display">
+                                    Display
+                                </option>
+
+                                <option value="responsive">
+                                    Responsive
+                                </option>
+
+                                <option value="native">
+                                    Native
+                                </option>
+
+                                <option value="text">
+                                    Text
+                                </option>
+
+                            </select>
+
+
+                            <small
+                                id="typeHelp"
+                                class="field-help"
+                            >
+                                Select the primary type of advertising
+                                this placement is designed to display.
+                            </small>
+
+
+                            <div
+                                id="typeError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                       <!-- =============================================
+                             SUPPORTED FORMATS
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label>
+                                Supported Ad Formats
+                                <span>*</span>
+                            </label>
+
+
+                            <div
+                                id="formatOptions"
+                                class="checkbox-grid"
+                            >
+
+
+                                <label class="checkbox-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedFormats"
+                                        value="display"
+                                    >
+
+                                    <span class="custom-checkbox"></span>
+
+                                    <span class="checkbox-content">
+
+                                        <strong>
+                                            Display
+                                        </strong>
+
+                                        <small>
+                                            Standard visual banner ads
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="checkbox-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedFormats"
+                                        value="responsive"
+                                    >
+
+                                    <span class="custom-checkbox"></span>
+
+                                    <span class="checkbox-content">
+
+                                        <strong>
+                                            Responsive
+                                        </strong>
+
+                                        <small>
+                                            Automatically adapts to space
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="checkbox-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedFormats"
+                                        value="native"
+                                    >
+
+                                    <span class="custom-checkbox"></span>
+
+                                    <span class="checkbox-content">
+
+                                        <strong>
+                                            Native
+                                        </strong>
+
+                                        <small>
+                                            Content-style advertisements
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="checkbox-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedFormats"
+                                        value="text"
+                                    >
+
+                                    <span class="custom-checkbox"></span>
+
+                                    <span class="checkbox-content">
+
+                                        <strong>
+                                            Text
+                                        </strong>
+
+                                        <small>
+                                            Text-based advertisements
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+
+                            <small
+                                id="formatsHelp"
+                                class="field-help"
+                            >
+                                Select every format that this placement
+                                can safely display.
+                            </small>
+
+
+                            <div
+                                id="formatsError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- =============================================
+                             SUPPORTED SIZES
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label>
+                                Supported Ad Sizes
+                                <span>*</span>
+                            </label>
+
+
+                            <div
+                                id="sizeOptions"
+                                class="size-grid"
+                            >
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="responsive"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            Responsive
+                                        </strong>
+
+                                        <small>
+                                            Flexible
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="728x90"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            728 × 90
+                                        </strong>
+
+                                        <small>
+                                            Leaderboard
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="300x250"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            300 × 250
+                                        </strong>
+
+                                        <small>
+                                            Medium Rectangle
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="336x280"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            336 × 280
+                                        </strong>
+
+                                        <small>
+                                            Large Rectangle
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="300x600"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            300 × 600
+                                        </strong>
+
+                                        <small>
+                                            Half Page
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="320x50"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            320 × 50
+                                        </strong>
+
+                                        <small>
+                                            Mobile Banner
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+
+                                <label class="size-option">
+
+                                    <input
+                                        type="checkbox"
+                                        name="supportedSizes"
+                                        value="320x100"
+                                    >
+
+                                    <span class="size-check"></span>
+
+                                    <span class="size-content">
+
+                                        <strong>
+                                            320 × 100
+                                        </strong>
+
+                                        <small>
+                                            Large Mobile Banner
+                                        </small>
+
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+
+                            <small
+                                id="sizesHelp"
+                                class="field-help"
+                            >
+                                Select every ad size that fits this
+                                placement.
+                            </small>
+
+
+                            <div
+                                id="sizesError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- =============================================
+                             DESCRIPTION
+                        ============================================== -->
+
+                        <div class="form-group">
+
+                            <label
+                                for="placementDescription"
+                            >
+                                Description
+                            </label>
+
+
+                            <textarea
+                                id="placementDescription"
+                                name="description"
+                                maxlength="300"
+                                rows="4"
+                                placeholder="Describe where this placement appears on your website..."
+                            ></textarea>
+
+
+                            <div class="textarea-footer">
+
+                                <small class="field-help">
+                                    Optional. This can help you remember
+                                    exactly where the placement is located.
+                                </small>
+
+                                <span
+                                    id="descriptionCounter"
+                                    class="character-counter"
+                                >
+                                    0 / 300
+                                </span>
+
+                            </div>
+
+
+                            <div
+                                id="descriptionError"
+                                class="field-error"
+                            ></div>
+
+                        </div>
+
+
+                        <!-- =============================================
+                             FORM ACTIONS
+                        ============================================== -->
+
+                        <div class="form-actions">
+
+                            <a
+                                id="cancelPlacementButton"
+                                href="publisher-placements.html"
+                                class="cancel-button"
+                            >
+                                Cancel
+                            </a>
+
+
+                            <button
+                                id="submitPlacementButton"
+                                class="submit-button"
+                                type="submit"
+                            >
+
+                                <span id="submitButtonText">
+                                    Create Placement
+                                </span>
+
+                                <span
+                                    id="submitButtonLoader"
+                                    class="submit-loader hidden"
+                                ></span>
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- =================================================
+                     SIDE INFORMATION
+                ================================================== -->
+
+                <aside class="placement-side-column">
+
+
+                    <!-- WEBSITE PREVIEW -->
+
+                    <div
+                        id="selectedWebsiteCard"
+                        class="side-info-card website-preview-card hidden"
+                    >
+
+                        <div class="side-card-header">
+
+                            <span class="side-card-icon">
+                                ◉
+                            </span>
+
+                            <div>
+
+                                <span>
+                                    SELECTED WEBSITE
+                                </span>
+
+                                <h3 id="selectedWebsiteName">
+                                    —
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="website-preview-details">
+
+                            <div>
+
+                                <span>
+                                    Domain
+                                </span>
+
+                                <strong id="selectedWebsiteDomain">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Category
+                                </span>
+
+                                <strong id="selectedWebsiteCategory">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Status
+                                </span>
+
+                                <strong
+                                    id="selectedWebsiteStatus"
+                                    class="website-status"
+                                >
+                                    Approved
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+<!-- PLACEMENT GUIDE -->
+
+                    <div class="side-info-card">
+
+                        <div class="side-card-header">
+
+                            <span class="side-card-icon">
+                                ℹ
+                            </span>
+
+                            <div>
+
+                                <span>
+                                    PLACEMENT GUIDE
+                                </span>
+
+                                <h3>
+                                    Best practices
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="guide-list">
+
+
+                            <div class="guide-item">
+
+                                <span>
+                                    1
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Choose a clear name
+                                    </strong>
+
+                                    <p>
+                                        Example: Homepage Top Banner
+                                        or Article Sidebar.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="guide-item">
+
+                                <span>
+                                    2
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Match the available space
+                                    </strong>
+
+                                    <p>
+                                        Only select sizes that actually
+                                        fit your website layout.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="guide-item">
+
+                                <span>
+                                    3
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Use responsive where possible
+                                    </strong>
+
+                                    <p>
+                                        Responsive placements can adapt
+                                        better to different screens.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="guide-item">
+
+                                <span>
+                                    4
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Wait for approval
+                                    </strong>
+
+                                    <p>
+                                        New placements are submitted
+                                        as pending and must be approved
+                                        before they can serve ads.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- APPROVAL NOTICE -->
+
+                    <div class="approval-notice">
+
+                        <div class="approval-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Approval required
+                            </strong>
+
+                            <p>
+                                Your new placement will remain
+                                <b>pending</b> until it is reviewed.
+                                Active ad code is only available for
+                                approved placements.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================== -->
+
+<script type="module">
+
+    import {
+        initializePublisherAddPlacement
+    } from "./publisher-add-placement.js";
+
+
+    initializePublisherAddPlacement();
+
+</script>
+
+</body>
+
+</html>
+

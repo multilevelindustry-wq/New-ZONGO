@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signedIn(){ return request.auth != null; }
+  function admin(){ return signedIn() && request.auth.token.admin == true; }
+  function own(uid){ return signedIn() && request.auth.uid == uid; }
+  match /users/{uid} {
+   allow read: if own(uid) || admin();
+   allow create: if own(uid) && request.resource.data.uid == uid && request.resource.data.role in ['seller','affiliate'] && (request.resource.data.affiliateStatus == 'pending' || request.resource.data.affiliateStatus == 'not_applicable');
+   allow update: if admin() || (own(uid) && request.resource.data.role == resource.data.role && request.resource.data.affiliateStatus == resource.data.affiliateStatus && request.resource.data.uid == resource.data.uid);
+  }
+  match /products/{id} {
+   allow read: if resource.data.status == 'published' && resource.data.storeVisible == true || admin() || (signedIn() && resource.data.sellerId == request.auth.uid);
+   allow create: if signedIn() && request.resource.data.sellerId == request.auth.uid && request.resource.data.status == 'published';
+   allow update, delete: if admin() || (signedIn() && resource.data.sellerId == request.auth.uid && request.resource.data.sellerId == resource.data.sellerId);
+  }
+  match /orders/{id} {
+   allow read: if admin() || (signedIn() && (resource.data.buyerId == request.auth.uid || resource.data.sellerId == request.auth.uid || resource.data.affiliateId == request.auth.uid));
+   allow create, update, delete: if admin();
+  }
+  match /notifications/{id} {
+   allow read: if signedIn() && resource.data.userId == request.auth.uid;
+   allow update: if signedIn() && resource.data.userId == request.auth.uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+   allow create, delete: if admin();
+  }
+ }
+}
