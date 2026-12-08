@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Verify Your Email | Zongo</title>
+
+    <meta
+        name="description"
+        content="Verify your email address to continue to your Zongo account."
+    >
+
+    <link
+        rel="stylesheet"
+        href="./auth.css"
+    >
+
+    <style>
+
+        /* ==================================================
+           VERIFICATION PAGE
+        ================================================== */
+
+        .verification-wrapper {
+
+            width: 100%;
+            max-width: 520px;
+
+            margin: 0 auto;
+
+        }
+
+
+        .verification-icon {
+
+            width: 76px;
+            height: 76px;
+
+            margin: 0 auto 24px;
+
+            display: grid;
+            place-items: center;
+
+            color: #2563eb;
+            background: #eff6ff;
+
+            border-radius: 50%;
+
+            font-size: 32px;
+
+        }
+
+
+        .verification-card {
+
+            text-align: center;
+
+        }
+
+
+        .verification-email {
+
+            display: inline-block;
+
+            max-width: 100%;
+
+            margin: 18px 0;
+
+            padding: 10px 14px;
+
+            color: #2563eb;
+            background: #eff6ff;
+
+            border-radius: 8px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            overflow-wrap: anywhere;
+
+        }
+
+
+        .verification-description {
+
+            margin: 0 auto 24px;
+
+            color: #6b7280;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .verification-actions {
+
+            display: grid;
+
+            gap: 12px;
+
+        }
+
+
+        .verification-secondary {
+
+            width: 100%;
+            min-height: 48px;
+
+            padding: 0 18px;
+
+            color: #2563eb;
+            background: #ffffff;
+
+            border: 1px solid #dbeafe;
+
+            border-radius: 10px;
+
+            cursor: pointer;
+
+            font: inherit;
+            font-size: 14px;
+            font-weight: 700;
+
+        }
+
+
+        .verification-secondary:hover {
+
+            background: #eff6ff;
+
+        }
+
+
+        .verification-logout {
+
+            margin-top: 18px;
+
+            color: #6b7280;
+
+            background: transparent;
+
+            border: 0;
+
+            cursor: pointer;
+
+            font: inherit;
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+        }
+
+
+        .verification-logout:hover {
+
+            color: #dc2626;
+
+        }
+
+
+        .verification-note {
+
+            margin-top: 22px;
+
+            padding: 14px;
+
+            color: #6b7280;
+
+            background: #f8fafc;
+
+            border-radius: 10px;
+
+            font-size: 12px;
+
+            line-height: 1.6;
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="auth-page">
+
+        <!-- ==================================================
+             HEADER
+        ================================================== -->
+
+        <header class="auth-header">
+
+            <a
+                href="./index.html"
+                class="auth-logo"
+            >
+                Zongo
+            </a>
+
+            <div class="auth-header-text">
+
+                Account verification
+
+            </div>
+
+        </header>
+
+
+        <!-- ==================================================
+             MAIN
+        ================================================== -->
+
+        <main class="auth-main">
+
+            <div class="verification-wrapper">
+
+                <section
+                    class="auth-card verification-card"
+                >
+
+                    <!-- ==================================================
+                         ICON
+                    ================================================== -->
+
+                    <div class="verification-icon">
+
+                        ✉
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         HEADING
+                    ================================================== -->
+
+                    <div class="auth-card-heading">
+
+                        <h2>
+                            Verify your email
+                        </h2>
+
+                        <p>
+                            We've sent a verification link to:
+                        </p>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         EMAIL
+                    ================================================== -->
+
+                    <div
+                        id="verificationEmail"
+                        class="verification-email"
+                    >
+                        Loading...
+                    </div>
+
+
+                    <!-- ==================================================
+                         DESCRIPTION
+                    ================================================== -->
+
+                    <p class="verification-description">
+
+                        Open the email from Zongo and click
+                        the verification link. Once you've verified
+                        your email, return here and select
+                        <strong>I've verified my email</strong>.
+
+                    </p>
+
+
+                    <!-- ==================================================
+                         MESSAGE
+                    ================================================== -->
+
+                    <div
+                        id="authMessage"
+                        class="auth-message"
+                        role="alert"
+                    ></div>
+
+
+                    <!-- ==================================================
+                         ACTIONS
+                    ================================================== -->
+
+                    <div class="verification-actions">
+
+                        <button
+                            type="button"
+                            class="auth-submit"
+                            id="checkVerification"
+                        >
+                            I've verified my email
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="verification-secondary"
+                            id="resendVerification"
+                        >
+                            Resend verification email
+                        </button>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         NOTE
+                    ================================================== -->
+
+                    <div class="verification-note">
+
+                        Didn't receive the email?
+                        Check your spam or junk folder.
+                        You can also request another verification email.
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         LOGOUT
+                    ================================================== -->
+
+                    <button
+                        type="button"
+                        class="verification-logout"
+                        id="verificationLogout"
+                    >
+                        Log out
+
+                    </button>
+
+                </section>
+
+            </div>
+
+        </main>
+
+
+        <!-- ==================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="auth-footer">
+
+            © 2026 Zongo. All rights reserved.
+
+        </footer>
+
+    </div>
+
+
+    <!-- ======================================================
+         VERIFICATION SCRIPT
+    ====================================================== -->
+
+    <script type="module">
+
+        import {
+            waitForAuth,
+            logoutUser,
+            getAuthErrorMessage
+        } from "./auth.js";
+
+        import {
+            resendZongoVerificationEmail,
+            refreshZongoVerificationStatus
+        } from "./email-verification.js";
+
+
+        /* ==================================================
+           ELEMENTS
+        ================================================== */
+
+        const verificationEmail =
+            document.getElementById(
+                "verificationEmail"
+            );
+
+        const authMessage =
+            document.getElementById(
+                "authMessage"
+            );
+
+        const checkVerification =
+            document.getElementById(
+                "checkVerification"
+            );
+
+        const resendVerification =
+            document.getElementById(
+                "resendVerification"
+            );
+
+        const verificationLogout =
+            document.getElementById(
+                "verificationLogout"
+            );
+
+
+        /* ==================================================
+           SHOW MESSAGE
+        ================================================== */
+
+        function showMessage(
+            message,
+            type = "error"
+        ) {
+
+            authMessage.textContent =
+                message;
+
+            authMessage.className =
+                `auth-message show ${type}`;
+
+        }
+
+
+        /* ==================================================
+           INITIALIZE PAGE
+        ================================================== */
+
+        async function initializeVerificationPage() {
+
+            const user =
+                await waitForAuth();
+
+
+            /* ==============================================
+               USER NOT LOGGED IN
+            ============================================== */
+
+            if (!user) {
+
+                window.location.href =
+                    "login.html";
+
+                return;
+
+            }
+
+
+            /* ==============================================
+               ALREADY VERIFIED
+            ============================================== */
+
+            if (user.emailVerified) {
+
+                window.location.href =
+                    "login.html";
+
+                return;
+
+            }
+
+
+            /* ==============================================
+               SHOW EMAIL
+            ============================================== */
+
+            verificationEmail.textContent =
+                user.email ||
+                "your email address";
+
+        }
+
+
+        /* ==================================================
+           CHECK VERIFICATION
+        ================================================== */
+
+        checkVerification.addEventListener(
+            "click",
+            async () => {
+
+                checkVerification.disabled =
+                    true;
+
+                checkVerification.textContent =
+                    "Checking...";
+
+
+                try {
+
+                    const result =
+                        await refreshZongoVerificationStatus();
+
+
+                    if (!result.loggedIn) {
+
+                        window.location.href =
+                            "login.html";
+
+                        return;
+
+                    }
+
+
+                    if (!result.verified) {
+
+                        showMessage(
+
+                            "Your email is not verified yet. Please click the verification link in your email.",
+
+                            "error"
+
+                        );
+
+                        checkVerification.disabled =
+                            false;
+
+                        checkVerification.textContent =
+                            "I've verified my email";
+
+                        return;
+
+                    }
+
+
+                    showMessage(
+
+                        "Email verified successfully. Redirecting to your dashboard...",
+
+                        "success"
+
+                    );
+
+
+                    /*
+                       Small delay so the user
+                       can see the success message.
+                    */
+
+                    setTimeout(
+                        async () => {
+
+                            /*
+                               This performs the role check
+                               and sends the user to the
+                               correct dashboard.
+                            */
+
+                            const {
+                                redirectToRoleDashboard
+                            } =
+                                await import(
+                                    "./role-auth.js"
+                                );
+
+                            await redirectToRoleDashboard();
+
+                        },
+                        700
+                    );
+
+                } catch (error) {
+
+                    console.error(
+                        "Verification check failed:",
+                        error
+                    );
+
+                    showMessage(
+                        getAuthErrorMessage(
+                            error
+                        )
+                    );
+
+                    checkVerification.disabled =
+                        false;
+
+                    checkVerification.textContent =
+                        "I've verified my email";
+
+                }
+
+            }
+        );
+
+
+        /* ==================================================
+           RESEND EMAIL
+        ================================================== */
+
+        resendVerification.addEventListener(
+            "click",
+            async () => {
+
+                resendVerification.disabled =
+                    true;
+
+                resendVerification.textContent =
+                    "Sending...";
+
+
+                try {
+
+                    await resendZongoVerificationEmail();
+
+                    showMessage(
+
+                        "A new verification email has been sent. Please check your inbox.",
+
+                        "success"
+
+                    );
+
+                    resendVerification.textContent =
+                        "Email sent";
+
+
+                    /*
+                       Prevent rapid repeated requests.
+                    */
+
+                    setTimeout(
+                        () => {
+
+                            resendVerification.disabled =
+                                false;
+
+                            resendVerification.textContent =
+                                "Resend verification email";
+
+                        },
+                        30000
+                    );
+
+                } catch (error) {
+
+                    console.error(
+                        "Resend verification failed:",
+                        error
+                    );
+
+                    showMessage(
+                        getAuthErrorMessage(
+                            error
+                        )
+                    );
+
+                    resendVerification.disabled =
+                        false;
+
+                    resendVerification.textContent =
+                        "Resend verification email";
+
+                }
+
+            }
+        );
+
+
+        /* ==================================================
+           LOGOUT
+        ================================================== */
+
+        verificationLogout.addEventListener(
+            "click",
+            async () => {
+
+                verificationLogout.disabled =
+                    true;
+
+                verificationLogout.textContent =
+                    "Logging out...";
+
+
+                try {
+
+                    await logoutUser(
+                        "login.html"
+                    );
+
+                } catch (error) {
+
+                    console.error(
+                        "Logout failed:",
+                        error
+                    );
+
+                    verificationLogout.disabled =
+                        false;
+
+                    verificationLogout.textContent =
+                        "Log out";
+
+                }
+
+            }
+        );
+
+
+        /* ==================================================
+           START
+        ================================================== */
+
+        initializeVerificationPage();
+
+    </script>
+
+</body>
+
+</html>
